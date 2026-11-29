@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:00:02+00:00",
+ "updated": "2026-11-29T19:03:16+00:00",
  "count": 36,
  "criteria": {
   "minRooms": 3,
@@ -12,7 +12,10 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [],
+ "errors": [
+  "Logic-Immo",
+  "PAP"
+ ],
  "listings": [
   {
    "id": "pap-439401399",
@@ -118,15 +121,15 @@
    "lng": 2.41762,
    "phone": "0534401798",
    "addressPublished": false,
+   "firstSeen": "2026-11-28T06:30:04+00:00",
+   "inSector": true,
+   "pricePerM2": 29.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag313862-563278049"
     }
-   ],
-   "firstSeen": "2026-11-28T06:30:04+00:00",
-   "inSector": true,
-   "pricePerM2": 29.4
+   ]
   },
   {
    "id": "bi-gedeon-29341207",
@@ -222,15 +225,15 @@
    "lng": 2.410151161203584,
    "phone": "0757921512",
    "addressPublished": true,
+   "firstSeen": "2026-11-26T18:00:06+00:00",
+   "inSector": true,
+   "pricePerM2": 31.7,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61797743"
     }
-   ],
-   "firstSeen": "2026-11-26T18:00:06+00:00",
-   "inSector": true,
-   "pricePerM2": 31.7
+   ]
   },
   {
    "id": "li-26HJBM7GVD32",
@@ -305,12 +308,6 @@
    "lng": 2.399473,
    "phone": null,
    "addressPublished": null,
-   "alsoOn": [
-    {
-     "source": "PAP (particulier)",
-     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
-    }
-   ],
    "firstSeen": "2026-11-25T18:00:05+00:00",
    "inSector": true,
    "pricePerM2": 44.1
@@ -664,15 +661,15 @@
    "lng": 2.454880075830463,
    "phone": "0143944242",
    "addressPublished": true,
+   "firstSeen": "2026-11-20T18:00:04+00:00",
+   "inSector": false,
+   "pricePerM2": 30.1,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-13915603"
     }
-   ],
-   "firstSeen": "2026-11-20T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 30.1
+   ]
   },
   {
    "id": "li-26KITINF9SHY",
@@ -804,15 +801,15 @@
    "lng": 2.41311,
    "phone": "0603017403",
    "addressPublished": false,
+   "firstSeen": "2026-11-19T06:30:03+00:00",
+   "inSector": true,
+   "pricePerM2": 30.3,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10742"
     }
-   ],
-   "firstSeen": "2026-11-19T06:30:03+00:00",
-   "inSector": true,
-   "pricePerM2": 30.3
+   ]
   },
   {
    "id": "li-26C1FBR7XVXJ",
@@ -895,15 +892,15 @@
    "lng": 2.41334,
    "phone": "0178902020",
    "addressPublished": false,
+   "firstSeen": "2026-11-18T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 30.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7199601"
     }
-   ],
-   "firstSeen": "2026-11-18T18:00:02+00:00",
-   "inSector": true,
-   "pricePerM2": 30.4
+   ]
   },
   {
    "id": "li-26P2XG5JEU8T",
