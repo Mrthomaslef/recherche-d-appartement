@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T19:03:16+00:00",
- "count": 36,
+ "updated": "2026-11-30T06:30:01+00:00",
+ "count": 35,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -12,10 +12,7 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [
-  "Logic-Immo",
-  "PAP"
- ],
+ "errors": [],
  "listings": [
   {
    "id": "pap-439401399",
@@ -121,15 +118,15 @@
    "lng": 2.41762,
    "phone": "0534401798",
    "addressPublished": false,
-   "firstSeen": "2026-11-28T06:30:04+00:00",
-   "inSector": true,
-   "pricePerM2": 29.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag313862-563278049"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-28T06:30:04+00:00",
+   "inSector": true,
+   "pricePerM2": 29.4
   },
   {
    "id": "bi-gedeon-29341207",
@@ -225,15 +222,15 @@
    "lng": 2.410151161203584,
    "phone": "0757921512",
    "addressPublished": true,
-   "firstSeen": "2026-11-26T18:00:06+00:00",
-   "inSector": true,
-   "pricePerM2": 31.7,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61797743"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-26T18:00:06+00:00",
+   "inSector": true,
+   "pricePerM2": 31.7
   },
   {
    "id": "li-26HJBM7GVD32",
@@ -308,6 +305,12 @@
    "lng": 2.399473,
    "phone": null,
    "addressPublished": null,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ],
    "firstSeen": "2026-11-25T18:00:05+00:00",
    "inSector": true,
    "pricePerM2": 44.1
@@ -661,15 +664,15 @@
    "lng": 2.454880075830463,
    "phone": "0143944242",
    "addressPublished": true,
-   "firstSeen": "2026-11-20T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 30.1,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-13915603"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-20T18:00:04+00:00",
+   "inSector": false,
+   "pricePerM2": 30.1
   },
   {
    "id": "li-26KITINF9SHY",
@@ -801,15 +804,15 @@
    "lng": 2.41311,
    "phone": "0603017403",
    "addressPublished": false,
-   "firstSeen": "2026-11-19T06:30:03+00:00",
-   "inSector": true,
-   "pricePerM2": 30.3,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10742"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-19T06:30:03+00:00",
+   "inSector": true,
+   "pricePerM2": 30.3
   },
   {
    "id": "li-26C1FBR7XVXJ",
@@ -892,15 +895,15 @@
    "lng": 2.41334,
    "phone": "0178902020",
    "addressPublished": false,
-   "firstSeen": "2026-11-18T18:00:02+00:00",
-   "inSector": true,
-   "pricePerM2": 30.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7199601"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-18T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 30.4
   },
   {
    "id": "li-26P2XG5JEU8T",
@@ -971,7 +974,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-11-29T01:31:15.826Z",
+   "updated": "2026-11-30T01:21:19.458Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1170,7 +1173,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-11-29T16:40:05.211Z",
+   "updated": "2026-11-30T02:11:26.765Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -1213,7 +1216,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-11-29T01:51:32.214Z",
+   "updated": "2026-11-30T02:06:25.718Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1263,54 +1266,6 @@
    "firstSeen": "2026-11-15T17:16:21+00:00",
    "inSector": true,
    "pricePerM2": 27.5
-  },
-  {
-   "id": "li-26N9QBLGJ7W6",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26N9QBLGJ7W6",
-   "price": 2500,
-   "chargesIncluded": true,
-   "surface": 62,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12ème arrondissement",
-   "district": "Bel-Air",
-   "floor": "1/6",
-   "energy": null,
-   "title": "Appartement meublé 2 chambres - Paris 12 - 62m2",
-   "description": "Location meublée Paris Attitude (Référence 14107). Retrouvez la visite virtuelle de cet appartement meublé et envoyez votre demande de location uniquement via notre site Paris Attitude. Cet appartement meublé prêt à vivre peut être réservé pour une durée comprise entre 6 mois et un an. Cet appartement de 62 m² , 3 pièces, est situé avenue du General Michel Bizot dans le 12ème arrondissement , au 1er étage d'un immeuble du 19ème siècle et il peut accueillir 4 personnes. Cet appartement est équip...",
-   "photo": "https://cdnihddipa.cloudimg.io/3/2/7/a/327aea47-b9de-4f02-8b30-c18ba92c767d.jpg?ci_seal=11b5c564f27a3cd4da5f559f7d34adf6c06774a8",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/3/2/7/a/327aea47-b9de-4f02-8b30-c18ba92c767d.jpg?ci_seal=11b5c564f27a3cd4da5f559f7d34adf6c06774a8",
-    "https://cdnihddipa.cloudimg.io/4/d/d/f/4ddfaaff-251f-49a9-b1c4-cd116ebddac8.jpg?ci_seal=8581332ac935101d994dd5c8889f6cdc507bb172",
-    "https://cdnihddipa.cloudimg.io/3/a/e/b/3aeb625d-6fa8-43d1-be51-1746d5f8f5cb.jpg?ci_seal=a8a49723ba1868f8b3755d9406e4b545825b132e",
-    "https://cdnihddipa.cloudimg.io/f/1/9/e/f19e914a-321d-4e1e-8825-dfec34b6ee17.jpg?ci_seal=ce0eccc7db1d534711538843ebbff75055b104b9",
-    "https://cdnihddipa.cloudimg.io/7/6/0/9/7609e527-4bb4-4dac-8b6d-5b5adfe2d5e9.jpg?ci_seal=67ae9a8b08190da1c1f8394d61576cef42794466",
-    "https://cdnihddipa.cloudimg.io/a/8/4/b/a84b9c2c-1ffb-4894-9cae-d510ab581bd3.jpg?ci_seal=8d9eccb736c4049ff8d01296a9c8661ed2971b1f",
-    "https://cdnihddipa.cloudimg.io/6/6/b/3/66b3790f-8ee1-48d7-8195-f26f49c79794.jpg?ci_seal=7f402b7c5f9f55ce10b38bc6cd5bd3424f8fc455",
-    "https://cdnihddipa.cloudimg.io/6/9/e/c/69eca815-ebbe-4925-8f0f-f46bf75e0460.jpg?ci_seal=baae623941c2bda4d61b3863a8e4555f5c5aa657",
-    "https://cdnihddipa.cloudimg.io/1/c/4/8/1c489ded-3b0f-4973-aac5-47e90e891bde.jpg?ci_seal=9489dfab69d7b2dbd0d7479a098461788faea8e7",
-    "https://cdnihddipa.cloudimg.io/e/5/e/0/e5e0e911-86a1-4036-b236-849abf3e0525.jpg?ci_seal=8a1f91c08298be92a2d75c9c6703c732b9ff810c",
-    "https://cdnihddipa.cloudimg.io/6/0/3/9/6039122d-1748-4c8d-bf7d-1b450ebf996e.jpg?ci_seal=0aa8a428dbb41894d971b413fe97bad29c04d05d",
-    "https://cdnihddipa.cloudimg.io/5/e/0/5/5e05a87d-91c8-4ad8-94ba-b9343d652ea8.jpg?ci_seal=c309fd8cfb97d18a157e15b858f498fbd216faa4",
-    "https://cdnihddipa.cloudimg.io/3/7/5/b/375b979b-6e0f-4590-a44a-50a32c39c6cd.jpg?ci_seal=ffcca5a3d6719d7530402106d2cd0badb835fa7a",
-    "https://cdnihddipa.cloudimg.io/5/6/3/9/56398850-74a8-484d-99fc-04c278393d02.jpg?ci_seal=fba89a457bd15d8bf3614fbd9f596aef868ff200",
-    "https://cdnihddipa.cloudimg.io/a/2/c/d/a2cd2be5-428e-4041-8618-c00accba1054.jpg?ci_seal=505db04aee7f6008e4759360a1f308504fd92f2b",
-    "https://cdnihddipa.cloudimg.io/c/e/1/8/ce188614-dcb8-4b9a-9569-feb49a3d0a9e.jpg?ci_seal=6b09fdff2172f38dc6324d908940415d202b7292"
-   ],
-   "published": "2026-09-04T00:16:00Z",
-   "updated": "2026-11-28T01:31:19.723Z",
-   "agency": "PARIS ATTITUDE",
-   "privateOwner": false,
-   "exclusive": true,
-   "lat": 48.8389,
-   "lng": 2.40845,
-   "phone": "0162045633",
-   "addressPublished": false,
-   "firstSeen": "2026-11-28T06:30:04+00:00",
-   "inSector": true,
-   "pricePerM2": 40.3
   },
   {
    "id": "li-265XKV257WAY",
