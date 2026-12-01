@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:57:52+00:00",
+ "updated": "2026-12-01T06:30:01+00:00",
  "count": 34,
  "criteria": {
   "minRooms": 3,
@@ -12,10 +12,50 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [
-  "PAP"
- ],
+ "errors": [],
  "listings": [
+  {
+   "id": "li-26JMGWX48S6F",
+   "source": "SeLoger / Logic-Immo",
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26JMGWX48S6F",
+   "price": 2750,
+   "chargesIncluded": true,
+   "surface": 91,
+   "rooms": 4,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12ème arrondissement",
+   "district": "Vallée de Fécamp",
+   "floor": "10/13",
+   "energy": "D",
+   "title": "Bel appartement familial, vue panoramique",
+   "description": "PARIS 12 € – MÉTRO DUGOMMIER / PORTE DE CHARENTON – SUPERBE 3/4 PIÈCES AVEC VUE PANORAMIQUE SUR PARIS Idéalement situé dans un quartier recherché du 12 € arrondissement, à proximité immédiate des commerces, des écoles et des transports (métros lignes 6 et 8, tramway T3a), et à quelques minutes du bois de Vincennes, nous vous proposons ce bel appartement situé au 10 € étage avec ascenseur d'une résidence de grand standing de 1974, sécurisée et avec gardien. Bénéficiant d'une belle luminosité et ...",
+   "photo": "https://cdnihddipa.cloudimg.io/8/f/c/7/8fc7e14f-180a-432d-a350-ca9362527afd.jpg?ci_seal=8828294fd6a71d1bf559aaaa7ec6ba423005fb82",
+   "photos": [
+    "https://cdnihddipa.cloudimg.io/8/f/c/7/8fc7e14f-180a-432d-a350-ca9362527afd.jpg?ci_seal=8828294fd6a71d1bf559aaaa7ec6ba423005fb82",
+    "https://cdnihddipa.cloudimg.io/1/6/5/e/165e6bb3-40fb-47ae-9f27-4160ec25d370.jpg?ci_seal=e455c5fe07075cccb641973bb36f8232c9ae22ec",
+    "https://cdnihddipa.cloudimg.io/3/6/2/3/362303b2-57cb-413a-b465-d68be7d40c3e.jpg?ci_seal=d4820d4a87c194d5674ff691dd310be98b6b1b82",
+    "https://cdnihddipa.cloudimg.io/c/2/5/b/c25b947a-2077-4662-84f7-1907f7812334.jpg?ci_seal=a50cb56395fa5c17c601fee38702017f7cc6aa20",
+    "https://cdnihddipa.cloudimg.io/4/c/8/d/4c8d0758-71a9-416f-a8ba-d0b2bd66bb97.jpg?ci_seal=dd987453fef8e39e61406ea4d96740449aecd24a",
+    "https://cdnihddipa.cloudimg.io/5/1/7/5/51753b15-8ee6-49d0-b2f7-56cfa7314944.jpg?ci_seal=39fa47e0b4709eeef6a8d48b7a0d28d3be993fc6",
+    "https://cdnihddipa.cloudimg.io/b/9/0/4/b904a099-ba53-498b-972f-5d7cd985c1c9.jpg?ci_seal=5eb88392a87a26ef97fe4376d47064f408f5ecb0",
+    "https://cdnihddipa.cloudimg.io/1/9/3/2/19321a80-dced-4691-907d-063e2bf08d81.jpg?ci_seal=aa811f6754af1f81be70bf8d6003d7c03da7b3f3",
+    "https://cdnihddipa.cloudimg.io/a/3/0/f/a30f10b5-3199-413f-bfa5-a499e6f56333.jpg?ci_seal=5727f85b6dea67b9b73c23cb64da5b392bf91927"
+   ],
+   "published": "2026-12-01T00:29:00Z",
+   "updated": "2026-12-01T00:31:10.172Z",
+   "agency": "AHT IMMOBILIER",
+   "privateOwner": false,
+   "exclusive": true,
+   "lng": 2.3968,
+   "lat": 48.83462,
+   "approxPosition": true,
+   "addressPublished": false,
+   "phone": "0155782727",
+   "firstSeen": "2026-12-01T06:30:01+00:00",
+   "inSector": true,
+   "pricePerM2": 30.2
+  },
   {
    "id": "li-26T1V2XE3YN5",
    "source": "SeLoger / Logic-Immo",
@@ -45,11 +85,10 @@
    "agency": "LAMIRAND ET ASSOCIES",
    "privateOwner": false,
    "exclusive": false,
-   "lng": 2.390936197276267,
    "lat": 48.83779687790442,
-   "approxPosition": false,
-   "addressPublished": true,
+   "lng": 2.390936197276267,
    "phone": "0142464486",
+   "addressPublished": true,
    "alsoOn": [
     {
      "source": "Bien'ici",
@@ -148,7 +187,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-11-30T16:56:11.931Z",
+   "updated": "2026-12-01T02:41:39.712Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -199,7 +238,7 @@
     "https://cdnihddipa.cloudimg.io/e/6/1/2/e612d9ef-6047-4caf-bc36-3e92b000fb2c.jpg?ci_seal=ce50b9189a65c01b431cc70c248952b36c53d171"
    ],
    "published": "2026-11-30T10:33:00Z",
-   "updated": "2026-11-30T10:41:15.237Z",
+   "updated": "2026-12-01T02:41:40.409Z",
    "agency": "MORISS IMMOBILIER SAINT MANDE-VINCENNES-PARIS 12",
    "privateOwner": false,
    "exclusive": true,
@@ -210,39 +249,6 @@
    "firstSeen": "2026-11-30T18:00:05+00:00",
    "inSector": true,
    "pricePerM2": 29.2
-  },
-  {
-   "id": "pap-439401399",
-   "source": "PAP (particulier)",
-   "url": "https://www.pap.fr/annonces/appartement-charenton-le-pont-94220-r439401399",
-   "price": 1550.0,
-   "chargesIncluded": true,
-   "surface": 66.0,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "94220",
-   "city": "Charenton-Le-Pont",
-   "district": null,
-   "title": "class=\"item-title-container\"> Location appartement 3 pièces 66 m² Charenton-Le-Pont (94220) 1.550 ",
-   "description": null,
-   "photo": "https://cdn.pap.fr/photos/pap/4c/5b/4c5bc6463e1e9eee36525cc0b5f941cd/4-p1.jpg",
-   "photos": [
-    "https://cdn.pap.fr/photos/pap/4c/5b/4c5bc6463e1e9eee36525cc0b5f941cd/4-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/9b/b3/9bb34dfcec28829e23b25fa5e9bb2628/9-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/5e/7c/5e7cfae2d6bf9db3a6b4cb47f8281389/5-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/ca/89/ca897cb41f942330a00fd5928e1830c6/c-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/13/aa/13aa84de2b11b3668a90485bc1678962/1-p1.jpg"
-   ],
-   "photosAll": true,
-   "published": "2026-11-28T08:00:00Z",
-   "agency": "Particulier",
-   "privateOwner": true,
-   "phone": "0651479624",
-   "lat": 48.819076,
-   "lng": 2.408508,
-   "firstSeen": "2026-11-28T18:00:03+00:00",
-   "inSector": true,
-   "pricePerM2": 23.5
   },
   {
    "id": "li-26CIW6TZ2AYC",
@@ -422,15 +428,18 @@
    "description": "Paris 12 - Aligre-Gare de Lyon Situé avenue Daumesnil, dans le 12e arrondissement de Paris, à proximité immédiate de la place Daumesnil et à quelques minutes du bois de Vincennes, découvrez ce magnifique appartement haussmannien entièrement meublé et équipé, au 4e étage avec ascenseur. Alliant le charme de l’ancien et le confort contemporain, cet appartement offre de belles prestations, notamment un parquet en point de Hongrie, une cheminée et d’élégantes moulures. Il se compose d’un beau séjou...",
    "photo": "https://cdnihddipa.cloudimg.io/6/d/d/4/6dd43a31-9ce5-41dd-98ff-c910c03db1a8.jpg?ci_seal=bded4f32290dc22f38038728940994883c4b8a67",
    "photos": [
-    "https://cdnihddipa.cloudimg.io/6/d/d/4/6dd43a31-9ce5-41dd-98ff-c910c03db1a8.jpg?ci_seal=bded4f32290dc22f38038728940994883c4b8a67",
-    "https://cdnihddipa.cloudimg.io/f/5/8/4/f58462d0-bdf0-4b43-8c94-fd3288d649bf.jpg?ci_seal=0bad44c61665ee34983de5977399d7ac088da384",
-    "https://cdnihddipa.cloudimg.io/9/2/4/2/92429d8f-c855-491e-bb39-5d472ac8b9a6.jpg?ci_seal=7b820a554ed3f567b8e5a9fe0bbb3b98ecb8543b",
-    "https://cdnihddipa.cloudimg.io/f/9/6/c/f96c68c3-e5ed-4e49-a739-48b6bb984c69.jpg?ci_seal=ef9a8afa16d89e248a89c80f9d1ee56a67e1ab07",
-    "https://cdnihddipa.cloudimg.io/6/8/4/c/684cbcb1-f1f0-48e3-afc5-ada41663cf6e.jpg?ci_seal=b55ae0f9219994d46dffe412013ad8890ec53b21",
-    "https://cdnihddipa.cloudimg.io/5/c/a/d/5cad4c20-9db7-4fb6-8f7f-fe6c47beef98.jpg?ci_seal=f88963349728b2f791de355c9a11cbdca2c63723",
-    "https://cdnihddipa.cloudimg.io/9/6/5/8/9658d1c3-80a4-45b9-b684-0d15a0bc105a.jpg?ci_seal=746248f9c1dd55568b4c2b5f5460b5842790201d",
-    "https://cdnihddipa.cloudimg.io/7/3/e/5/73e58cdf-098d-4c7f-998f-dcda599c590f.jpg?ci_seal=61724e2bad4647406a2e02844aa438801571f19a",
-    "https://cdnihddipa.cloudimg.io/9/c/b/2/9cb28bc1-e324-43c5-a4b4-af85cd1dd44f.jpg?ci_seal=eb963bc51d151929283560ba4c571ef534bf84a0"
+    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
    ],
    "published": "2026-11-25T13:15:00Z",
    "updated": "2026-11-29T14:56:10.613Z",
@@ -441,6 +450,12 @@
    "lng": 2.399473,
    "phone": null,
    "addressPublished": null,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ],
    "firstSeen": "2026-11-25T18:00:05+00:00",
    "inSector": true,
    "pricePerM2": 44.1
@@ -981,7 +996,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-11-30T01:21:19.458Z",
+   "updated": "2026-12-01T02:26:21.918Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1140,7 +1155,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-11-30T17:15:10.068Z",
+   "updated": "2026-12-01T02:26:21.211Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -1183,7 +1198,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-11-30T09:45:13.077Z",
+   "updated": "2026-12-01T02:31:27.86Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
