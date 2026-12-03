@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:30:05+00:00",
+ "updated": "2026-12-03T13:10:44+00:00",
  "count": 40,
  "criteria": {
   "minRooms": 3,
@@ -12,8 +12,69 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [],
+ "errors": [
+  "Logic-Immo",
+  "PAP"
+ ],
  "listings": [
+  {
+   "id": "bi-gedeon-29341207",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/gedeon-29341207",
+   "price": 1960,
+   "chargesIncluded": true,
+   "charges": null,
+   "surface": 65,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12e",
+   "district": "Bel-Air - Nord",
+   "floor": "2/8",
+   "elevator": true,
+   "furnished": true,
+   "energy": "C",
+   "title": "Chevreuse - 2 chambres à Bois De Vincennes",
+   "description": "Splendide appartement rénové et meublé situé à Boulevard Soult, dans le quartier de Bois de Vincennes, dans le 12e Arrondissement. Il est situé au Floorème étage avec ascenseur, à proximité des stations Michel Bizot, Porte Dorée et Picpus. Dans les environs, on peut trouver des attractions telles que le Parc Zoologique de Paris et le Château de Vincennes.\n\nIl est composé d'une chambre à coucher avec un lit double, un autre avec un lit individuel, une cuisine, une salle de bain et des toiletes indépendantes. Les lits sont équipés de draps doux, idéal pour un bon repos nocturne. La cuisine est e",
+   "photo": "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033372d950",
+   "photos": [
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033372d950",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670332428586",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670331ea937a",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033212f8de",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334496657",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703317a89a2",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703341b123f",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333a017d0",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333cb4407",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670331b32341",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703334203f6",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703326ebdf5",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033296c413",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670332f07d67",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670332c2232f",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334960267",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703346eef1f",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334c12de7",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033314669f",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334e9235a",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703350e0034",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
+    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
+   ],
+   "published": "2026-12-03T08:23:45.578Z",
+   "updated": "2026-12-03T08:23:45.578Z",
+   "agency": null,
+   "privateOwner": false,
+   "agencyFee": null,
+   "lat": 48.840807900899605,
+   "lng": 2.409064570025482,
+   "approxPosition": true,
+   "firstSeen": "2026-11-15T17:15:38+00:00",
+   "priceDrop": 60,
+   "inSector": true,
+   "pricePerM2": 30.2
+  },
   {
    "id": "li-26ZME4PL7QF1",
    "source": "SeLoger / Logic-Immo",
@@ -133,64 +194,6 @@
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 44.1
-  },
-  {
-   "id": "bi-gedeon-29341207",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/gedeon-29341207",
-   "price": 2020,
-   "chargesIncluded": true,
-   "charges": null,
-   "surface": 65,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12e",
-   "district": "Bel-Air - Nord",
-   "floor": "2/8",
-   "elevator": true,
-   "furnished": true,
-   "energy": "C",
-   "title": "Chevreuse - 2 chambres à Bois De Vincennes",
-   "description": "Splendide appartement rénové et meublé situé à Boulevard Soult, dans le quartier de Bois de Vincennes, dans le 12e Arrondissement. Il est situé au Floorème étage avec ascenseur, à proximité des stations Michel Bizot, Porte Dorée et Picpus. Dans les environs, on peut trouver des attractions telles que le Parc Zoologique de Paris et le Château de Vincennes.\n\nIl est composé d'une chambre à coucher avec un lit double, un autre avec un lit individuel, une cuisine, une salle de bain et des toiletes indépendantes. Les lits sont équipés de draps doux, idéal pour un bon repos nocturne. La cuisine est e",
-   "photo": "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033372d950",
-   "photos": [
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033372d950",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670332428586",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670331ea937a",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033212f8de",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334496657",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703317a89a2",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703341b123f",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333a017d0",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333cb4407",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670331b32341",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703334203f6",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703326ebdf5",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033296c413",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670332f07d67",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670332c2232f",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334960267",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703346eef1f",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334c12de7",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_667033314669f",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670334e9235a",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_66703350e0034",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
-    "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
-   ],
-   "published": "2026-12-02T14:53:45.254Z",
-   "updated": "2026-12-02T14:53:45.254Z",
-   "agency": null,
-   "privateOwner": false,
-   "agencyFee": null,
-   "lat": 48.840807900899605,
-   "lng": 2.409064570025482,
-   "approxPosition": true,
-   "firstSeen": "2026-11-15T17:15:38+00:00",
-   "priceDrop": 20,
-   "inSector": true,
-   "pricePerM2": 31.1
   },
   {
    "id": "li-26J9DZLPU74G",
@@ -319,15 +322,15 @@
    "lng": 2.3890185808347204,
    "phone": null,
    "addressPublished": null,
+   "firstSeen": "2026-12-02T18:00:04+00:00",
+   "inSector": false,
+   "pricePerM2": 34.0,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag757532-564183617"
     }
-   ],
-   "firstSeen": "2026-12-02T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 34.0
+   ]
   },
   {
    "id": "li-26DI8KKQR2JW",
@@ -486,15 +489,15 @@
    "lng": 2.390936197276267,
    "phone": "0142464486",
    "addressPublished": true,
+   "firstSeen": "2026-11-30T23:57:52+00:00",
+   "inSector": false,
+   "pricePerM2": 28.3,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag752352-563948486"
     }
-   ],
-   "firstSeen": "2026-11-30T23:57:52+00:00",
-   "inSector": false,
-   "pricePerM2": 28.3
+   ]
   },
   {
    "id": "li-26B3FIU4E783",
@@ -534,15 +537,15 @@
    "lng": 2.401699811010587,
    "phone": "0668176077",
    "addressPublished": true,
+   "firstSeen": "2026-11-30T18:00:05+00:00",
+   "inSector": true,
+   "pricePerM2": 32.2,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/hektor-sia-immo-2448"
     }
-   ],
-   "firstSeen": "2026-11-30T18:00:05+00:00",
-   "inSector": true,
-   "pricePerM2": 32.2
+   ]
   },
   {
    "id": "li-26BZTQTEI3LP",
@@ -665,15 +668,15 @@
    "lng": 2.41762,
    "phone": "0534401798",
    "addressPublished": false,
+   "firstSeen": "2026-11-28T06:30:04+00:00",
+   "inSector": true,
+   "pricePerM2": 29.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag313862-563278049"
     }
-   ],
-   "firstSeen": "2026-11-28T06:30:04+00:00",
-   "inSector": true,
-   "pricePerM2": 29.4
+   ]
   },
   {
    "id": "li-26HXXDDHRXB9",
@@ -711,15 +714,15 @@
    "lng": 2.410151161203584,
    "phone": "0757921512",
    "addressPublished": true,
+   "firstSeen": "2026-11-26T18:00:06+00:00",
+   "inSector": true,
+   "pricePerM2": 31.7,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61797743"
     }
-   ],
-   "firstSeen": "2026-11-26T18:00:06+00:00",
-   "inSector": true,
-   "pricePerM2": 31.7
+   ]
   },
   {
    "id": "li-26HJBM7GVD32",
@@ -1015,15 +1018,15 @@
    "lng": 2.454880075830463,
    "phone": "0143944242",
    "addressPublished": true,
+   "firstSeen": "2026-11-20T18:00:04+00:00",
+   "inSector": false,
+   "pricePerM2": 30.1,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-13915603"
     }
-   ],
-   "firstSeen": "2026-11-20T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 30.1
+   ]
   },
   {
    "id": "li-26KITINF9SHY",
@@ -1066,48 +1069,6 @@
    "firstSeen": "2026-11-19T18:00:03+00:00",
    "inSector": true,
    "pricePerM2": 25.2
-  },
-  {
-   "id": "li-26XMJ27HYG3X",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26XMJ27HYG3X",
-   "price": 2000,
-   "chargesIncluded": true,
-   "surface": 66,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "94220",
-   "city": "Charenton-le-Pont",
-   "district": "Archeveche",
-   "floor": "3/6",
-   "energy": "C",
-   "title": "Un cocon de sérénité aux portes du Bois de Vincennes",
-   "description": "Imaginez-vous dans un appartement T3 spacieux et lumineux, baigné de lumière naturelle grâce à son exposition sud-est. Cet appartement de 62,10 m², situé au 5ème étage d'un immeuble de 6 étages, est le refuge idéal pour une vie moderne et confortable. À l'intérieur, vous découvrirez un espace de vie chaleureux et bien agencé. La cuisine aménagée et équipée, de type coin cuisine, est parfaite pour les amateurs de cuisine. Les ouvertures en aluminium et les portes à double vitrage garantissent un...",
-   "photo": "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
-    "https://cdnihddipa.cloudimg.io/c/7/3/b/c73b3dac-df43-49d7-891c-4d0dc98caeff.jpg?ci_seal=ed78818944c153934a68d8b28f771c99f0a08140",
-    "https://cdnihddipa.cloudimg.io/c/2/a/8/c2a81830-dfbe-4240-b662-2143d2881f1a.jpg?ci_seal=bbfa367e7bc16356faaa773b5f72bc2f8f2aff0a",
-    "https://cdnihddipa.cloudimg.io/b/b/6/1/bb61276e-fc0a-4bed-97d4-96f0af7f1433.jpg?ci_seal=ae20302e64bea8db118e5e98645807e604e67a66",
-    "https://cdnihddipa.cloudimg.io/3/c/d/5/3cd5f03d-9960-4c8e-b19b-273cd828ad97.jpg?ci_seal=225d9c5a2a79f589211bf9bc49995930004ca0a1",
-    "https://cdnihddipa.cloudimg.io/b/8/e/0/b8e0cf22-e70f-44c9-b95f-7aca4af0d101.jpg?ci_seal=a6f3a19e8ebc2b8579c111124be9bda9f939274b",
-    "https://cdnihddipa.cloudimg.io/e/8/6/4/e86447a2-1159-4746-a880-63fcef88356b.jpg?ci_seal=deebd9952bae12d19339d91911d5cfce8d61f2c9",
-    "https://cdnihddipa.cloudimg.io/c/4/6/b/c46ba3db-42fc-4b5b-9c52-80e6a8f05878.jpg?ci_seal=11946d16cac56582c994fef623a626051fa5be3f",
-    "https://cdnihddipa.cloudimg.io/f/3/4/e/f34e9158-c996-4541-876f-52445526a9e1.jpg?ci_seal=70a8381827b59b1326a9218a5afa8438c4d561bb",
-    "https://cdnihddipa.cloudimg.io/6/1/1/9/6119ed8e-339e-4993-a85f-d4de1503c03f.jpg?ci_seal=40d792b8b18a6981a5e2e7e077660e6017388837"
-   ],
-   "published": "2026-11-19T04:22:00Z",
-   "updated": "2026-11-19T04:26:10.466Z",
-   "agency": "INSTANTiMMO - Jacky Merai",
-   "privateOwner": false,
-   "exclusive": true,
-   "lat": 48.82147,
-   "lng": 2.41311,
-   "phone": "0603017403",
-   "addressPublished": false,
-   "firstSeen": "2026-11-19T06:30:03+00:00",
-   "inSector": true,
-   "pricePerM2": 30.3
   },
   {
    "id": "li-26N6E9TI1V9I",
@@ -1160,6 +1121,54 @@
    "pricePerM2": 29.0
   },
   {
+   "id": "li-26XMJ27HYG3X",
+   "source": "SeLoger / Logic-Immo",
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26XMJ27HYG3X",
+   "price": 2000,
+   "chargesIncluded": true,
+   "surface": 66,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "94220",
+   "city": "Charenton-le-Pont",
+   "district": "Archeveche",
+   "floor": "3/6",
+   "energy": "C",
+   "title": "Un cocon de sérénité aux portes du Bois de Vincennes",
+   "description": "Imaginez-vous dans un appartement T3 spacieux et lumineux, baigné de lumière naturelle grâce à son exposition sud-est. Cet appartement de 62,10 m², situé au 5ème étage d'un immeuble de 6 étages, est le refuge idéal pour une vie moderne et confortable. À l'intérieur, vous découvrirez un espace de vie chaleureux et bien agencé. La cuisine aménagée et équipée, de type coin cuisine, est parfaite pour les amateurs de cuisine. Les ouvertures en aluminium et les portes à double vitrage garantissent un...",
+   "photo": "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
+   "photos": [
+    "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
+    "https://cdnihddipa.cloudimg.io/c/7/3/b/c73b3dac-df43-49d7-891c-4d0dc98caeff.jpg?ci_seal=ed78818944c153934a68d8b28f771c99f0a08140",
+    "https://cdnihddipa.cloudimg.io/c/2/a/8/c2a81830-dfbe-4240-b662-2143d2881f1a.jpg?ci_seal=bbfa367e7bc16356faaa773b5f72bc2f8f2aff0a",
+    "https://cdnihddipa.cloudimg.io/b/b/6/1/bb61276e-fc0a-4bed-97d4-96f0af7f1433.jpg?ci_seal=ae20302e64bea8db118e5e98645807e604e67a66",
+    "https://cdnihddipa.cloudimg.io/3/c/d/5/3cd5f03d-9960-4c8e-b19b-273cd828ad97.jpg?ci_seal=225d9c5a2a79f589211bf9bc49995930004ca0a1",
+    "https://cdnihddipa.cloudimg.io/b/8/e/0/b8e0cf22-e70f-44c9-b95f-7aca4af0d101.jpg?ci_seal=a6f3a19e8ebc2b8579c111124be9bda9f939274b",
+    "https://cdnihddipa.cloudimg.io/e/8/6/4/e86447a2-1159-4746-a880-63fcef88356b.jpg?ci_seal=deebd9952bae12d19339d91911d5cfce8d61f2c9",
+    "https://cdnihddipa.cloudimg.io/c/4/6/b/c46ba3db-42fc-4b5b-9c52-80e6a8f05878.jpg?ci_seal=11946d16cac56582c994fef623a626051fa5be3f",
+    "https://cdnihddipa.cloudimg.io/f/3/4/e/f34e9158-c996-4541-876f-52445526a9e1.jpg?ci_seal=70a8381827b59b1326a9218a5afa8438c4d561bb",
+    "https://cdnihddipa.cloudimg.io/6/1/1/9/6119ed8e-339e-4993-a85f-d4de1503c03f.jpg?ci_seal=40d792b8b18a6981a5e2e7e077660e6017388837"
+   ],
+   "published": "2026-11-18T12:49:16.176Z",
+   "updated": "2026-11-19T04:26:10.466Z",
+   "agency": "INSTANTiMMO - Jacky Merai",
+   "privateOwner": false,
+   "exclusive": true,
+   "lat": 48.82147,
+   "lng": 2.41311,
+   "phone": "0603017403",
+   "addressPublished": false,
+   "firstSeen": "2026-11-19T06:30:03+00:00",
+   "inSector": true,
+   "pricePerM2": 30.3,
+   "alsoOn": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10742"
+    }
+   ]
+  },
+  {
    "id": "li-26JXPH8K3VHS",
    "source": "SeLoger / Logic-Immo",
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26JXPH8K3VHS",
@@ -1198,12 +1207,6 @@
    "approxPosition": true,
    "addressPublished": false,
    "phone": "0141791790",
-   "alsoOn": [
-    {
-     "source": "Bien'ici",
-     "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10742"
-    }
-   ],
    "firstSeen": "2026-12-03T06:30:05+00:00",
    "inSector": true,
    "pricePerM2": 30.5
@@ -1289,15 +1292,15 @@
    "lng": 2.41334,
    "phone": "0178902020",
    "addressPublished": false,
+   "firstSeen": "2026-11-18T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 30.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7199601"
     }
-   ],
-   "firstSeen": "2026-11-18T18:00:02+00:00",
-   "inSector": true,
-   "pricePerM2": 30.4
+   ]
   },
   {
    "id": "li-26DPNFKHP91Z",
