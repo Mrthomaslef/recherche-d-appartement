@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T13:10:44+00:00",
- "count": 40,
+ "updated": "2026-12-03T18:00:03+00:00",
+ "count": 41,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -12,16 +12,104 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [
-  "Logic-Immo",
-  "PAP"
- ],
+ "errors": [],
  "listings": [
+  {
+   "id": "li-26FRQ1RETPTJ",
+   "source": "SeLoger / Logic-Immo",
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26FRQ1RETPTJ",
+   "price": 1627,
+   "chargesIncluded": true,
+   "surface": 60,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12ème arrondissement",
+   "district": "Jardin de Reuilly",
+   "floor": "1/5",
+   "energy": "D",
+   "title": "F2 non meublé",
+   "description": "Au 2 rue du charolais bel immeuble de haut standing au 1 er étage un F3 non meublé comprenant entrée un living deux chambres une salle d'eau wc une cuisine aménagée Pour réserver un créneau de visite merci de vous rendre sur le site du cabinet Poillot section location (lien de réservation en rouge en haut de la page), ou ou via Jinka de cliquer sur contacter l'agence. Après avoir complété le formulaire vous recevrez un mail vous permettant de vous inscrire à la visite. MERCI DE COMPLETER LA PAR...",
+   "photo": "https://cdnihddipa.cloudimg.io/9/b/4/6/9b463e12-db05-4c05-87e4-f67aa12e108d.jpg?ci_seal=48a0c2d60871caee8e19efa87e1884f310eef1db",
+   "photos": [
+    "https://cdnihddipa.cloudimg.io/9/b/4/6/9b463e12-db05-4c05-87e4-f67aa12e108d.jpg?ci_seal=48a0c2d60871caee8e19efa87e1884f310eef1db",
+    "https://cdnihddipa.cloudimg.io/e/a/6/2/ea6287a4-a582-4e50-b149-b6419f05840a.jpg?ci_seal=cfdab47bf0dff4401845e211d0a1259521e95e32",
+    "https://cdnihddipa.cloudimg.io/b/f/0/a/bf0a4756-e9ac-445e-ac57-7a4ab47aa94a.jpg?ci_seal=a6a29b4dfbc04feae20f7080d4df019837dc3cff",
+    "https://cdnihddipa.cloudimg.io/3/a/d/5/3ad5f63c-9c25-4e81-84bd-3bb69d4b9320.jpg?ci_seal=c589c26c78a2e63aba23869047cf27d9669189b2",
+    "https://cdnihddipa.cloudimg.io/9/8/b/d/98bd86e7-a8c4-4724-974f-0dcad9d5a603.jpg?ci_seal=a87269894c57fe07c855afb64a70654bcdfa64cc",
+    "https://cdnihddipa.cloudimg.io/a/1/a/9/a1a9d1c0-6934-4bac-8a24-8f20bc745f1d.jpg?ci_seal=3a051685fdfc9c281aa61069a10b61548aeeeea5",
+    "https://cdnihddipa.cloudimg.io/1/d/1/0/1d10d8ed-3736-403c-972d-99fb5982ae8f.jpg?ci_seal=dd32f1e3319db701df04428224196f05bfd2e34e",
+    "https://cdnihddipa.cloudimg.io/b/b/c/4/bbc4ac4e-107f-4430-ad02-d478c70b2ac1.jpg?ci_seal=1a7795b4c6b36f5a14ec0d7f57b64677fdb33931",
+    "https://cdnihddipa.cloudimg.io/4/5/6/5/45658c36-696e-4341-9c3f-042b32951847.jpg?ci_seal=85e9bb21874c305b85c5bdee6914455cc05ccd8d",
+    "https://cdnihddipa.cloudimg.io/7/3/2/e/732eb61c-9397-419f-8dff-b996d35d5c57.jpg?ci_seal=7ab5125b3c83b52833af2bbcc730aa4e5e42efc5",
+    "https://cdnihddipa.cloudimg.io/f/e/a/5/fea52b2b-ac6b-44ac-aa67-0eee08f2be9c.jpg?ci_seal=6747af191a399a3f27138cf6243c21fac18a4d47",
+    "https://cdnihddipa.cloudimg.io/f/5/5/d/f55d3938-e79d-48f9-811d-84cd2849b1cb.jpg?ci_seal=a3dded77d4786d921736103a6b73fe721dc88ad2"
+   ],
+   "published": "2026-12-03T17:37:00Z",
+   "updated": "2026-12-03T17:41:08.662Z",
+   "agency": "CABINET POILLOT",
+   "privateOwner": false,
+   "exclusive": true,
+   "lng": 2.387874738787988,
+   "lat": 48.83930576294598,
+   "approxPosition": false,
+   "addressPublished": true,
+   "phone": "0668539879",
+   "firstSeen": "2026-12-03T18:00:03+00:00",
+   "inSector": false,
+   "pricePerM2": 27.1
+  },
+  {
+   "id": "li-26P6M6SVW4QD",
+   "source": "SeLoger / Logic-Immo",
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26P6M6SVW4QD",
+   "price": 2070,
+   "chargesIncluded": true,
+   "surface": 76.3,
+   "rooms": 4,
+   "bedrooms": 3,
+   "zip": "75012",
+   "city": "Paris 12ème arrondissement",
+   "district": "Vallée de Fécamp",
+   "floor": "1/9",
+   "energy": "E",
+   "title": "4 pièces vide- 76m2-Boulevard Poniatowski-porte de charenton",
+   "description": "Laforêt vous présente en exclusivité, idéalement situé boulevard Poniatowski, au sein d'une copropriété bien entretenue, un bel appartement de 4 pièces entièrement rénové, proposé à la location vide. Situé au 1er étage avec ascenseur, cet appartement se compose d'une entrée avec placard, d'une cuisine indépendante aménagée et partiellement équipée, d'un séjour, de trois chambres, d'une salle d'eau, de WC séparés ainsi que de deux balcons. Disponibilité : immédiate Eau chaude individuelle électr...",
+   "photo": "https://cdnihddipa.cloudimg.io/a/a/6/6/aa6673f6-951a-4d16-a8c9-dfa2896e2327.jpg?ci_seal=ffaa2e091463ad5ecd5cdb0f2930e7ff7a99d6fe",
+   "photos": [
+    "https://cdnihddipa.cloudimg.io/a/a/6/6/aa6673f6-951a-4d16-a8c9-dfa2896e2327.jpg?ci_seal=ffaa2e091463ad5ecd5cdb0f2930e7ff7a99d6fe",
+    "https://cdnihddipa.cloudimg.io/a/0/8/1/a0816c79-9971-4c5a-b3dc-30345d0864bb.jpg?ci_seal=5fd0671becb5ced4336e805812cbb89c9722ad05",
+    "https://cdnihddipa.cloudimg.io/6/2/9/6/6296d538-c2e0-439a-8b2b-acc807fe5afa.jpg?ci_seal=182d7234dd13fba29633ab40b0ab30d2834dfaab",
+    "https://cdnihddipa.cloudimg.io/8/a/0/3/8a03d2a8-3f34-4760-b2c5-6f6af4117050.jpg?ci_seal=033ac690ce6b3b433d5bdd4d6af28fd401b9cb37",
+    "https://cdnihddipa.cloudimg.io/f/f/0/a/ff0a1b18-80ea-4d98-87d5-6dae59c43a60.jpg?ci_seal=82f43622b30a8ac5c65e4e6bf8a5e79e4a6111ac",
+    "https://cdnihddipa.cloudimg.io/2/5/a/b/25ab0f46-227a-41ab-b446-8d06de32032d.jpg?ci_seal=d0b53ea15a1750a69ff2c92471921d4094f1952c",
+    "https://cdnihddipa.cloudimg.io/8/f/4/7/8f475ac2-8856-4ecb-9ade-c48dc7086445.jpg?ci_seal=97b0c02fbe574391615c0d1927505077f39b1a6d",
+    "https://cdnihddipa.cloudimg.io/1/e/d/d/1edd0f30-3dd7-49e5-ad85-0c265077cc68.jpg?ci_seal=454ad9d4d4948c78094d5dd13088d06b769049a5",
+    "https://cdnihddipa.cloudimg.io/0/3/5/d/035dd906-9206-40a9-aa66-16d39c4253ad.jpg?ci_seal=17554691aa0e97626e62e3b3d2fb79fc3699de0a",
+    "https://cdnihddipa.cloudimg.io/f/f/6/e/ff6e8589-72a4-4527-8c2e-8c095f85f287.jpg?ci_seal=1d5b8ffb18f8e7bdd514a76e12a89250f47af5bf",
+    "https://cdnihddipa.cloudimg.io/0/9/5/d/095d2670-d701-466f-a903-6f8d31ae868f.jpg?ci_seal=0ac5c6acb2faadc30721cf75dd2fb9309288f330",
+    "https://cdnihddipa.cloudimg.io/4/a/7/b/4a7bde30-8fb4-48b8-b947-3baf8101a641.jpg?ci_seal=3af68036ce97aecd477d5ecccb5c6f2535f01091",
+    "https://cdnihddipa.cloudimg.io/3/5/a/e/35aefc43-14c6-4fd5-acb2-5809e3186d46.jpg?ci_seal=62ec8f2589292616edc8e240a6145b523b61bec2"
+   ],
+   "published": "2026-12-03T17:04:00Z",
+   "updated": "2026-12-03T17:10:12.134Z",
+   "agency": "LAFORET BASTILLE",
+   "privateOwner": false,
+   "exclusive": true,
+   "lng": 2.39963,
+   "lat": 48.83581,
+   "approxPosition": true,
+   "addressPublished": false,
+   "phone": "0143381948",
+   "firstSeen": "2026-12-03T18:00:03+00:00",
+   "inSector": true,
+   "pricePerM2": 27.1
+  },
   {
    "id": "bi-gedeon-29341207",
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/gedeon-29341207",
-   "price": 1960,
+   "price": 1980,
    "chargesIncluded": true,
    "charges": null,
    "surface": 65,
@@ -62,8 +150,8 @@
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
    ],
-   "published": "2026-12-03T08:23:45.578Z",
-   "updated": "2026-12-03T08:23:45.578Z",
+   "published": "2026-12-03T13:28:46.226Z",
+   "updated": "2026-12-03T13:28:46.226Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -73,7 +161,7 @@
    "firstSeen": "2026-11-15T17:15:38+00:00",
    "priceDrop": 60,
    "inSector": true,
-   "pricePerM2": 30.2
+   "pricePerM2": 30.5
   },
   {
    "id": "li-26ZME4PL7QF1",
@@ -106,11 +194,10 @@
    "agency": "AHT IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
-   "lng": 2.39347,
    "lat": 48.83694,
-   "approxPosition": true,
-   "addressPublished": false,
+   "lng": 2.39347,
    "phone": "0155782727",
+   "addressPublished": false,
    "firstSeen": "2026-12-03T06:30:05+00:00",
    "inSector": true,
    "pricePerM2": 31.1
@@ -226,7 +313,7 @@
     "https://cdnihddipa.cloudimg.io/c/5/0/c/c50c646d-eca2-442f-8b84-a8f6a74aea60.jpg?ci_seal=29f25c584ba0ded42c88899529a27d688e4c7d6e"
    ],
    "published": "2026-12-02T13:01:00Z",
-   "updated": "2026-12-03T01:51:18.006Z",
+   "updated": "2026-12-03T10:55:08.698Z",
    "agency": "FREDēLION Location",
    "privateOwner": false,
    "exclusive": false,
@@ -322,15 +409,15 @@
    "lng": 2.3890185808347204,
    "phone": null,
    "addressPublished": null,
-   "firstSeen": "2026-12-02T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 34.0,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag757532-564183617"
     }
-   ]
+   ],
+   "firstSeen": "2026-12-02T18:00:04+00:00",
+   "inSector": false,
+   "pricePerM2": 34.0
   },
   {
    "id": "li-26DI8KKQR2JW",
@@ -489,15 +576,15 @@
    "lng": 2.390936197276267,
    "phone": "0142464486",
    "addressPublished": true,
-   "firstSeen": "2026-11-30T23:57:52+00:00",
-   "inSector": false,
-   "pricePerM2": 28.3,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag752352-563948486"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-30T23:57:52+00:00",
+   "inSector": false,
+   "pricePerM2": 28.3
   },
   {
    "id": "li-26B3FIU4E783",
@@ -529,7 +616,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-12-03T02:31:35.828Z",
+   "updated": "2026-12-03T15:46:11.203Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -537,15 +624,15 @@
    "lng": 2.401699811010587,
    "phone": "0668176077",
    "addressPublished": true,
-   "firstSeen": "2026-11-30T18:00:05+00:00",
-   "inSector": true,
-   "pricePerM2": 32.2,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/hektor-sia-immo-2448"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-30T18:00:05+00:00",
+   "inSector": true,
+   "pricePerM2": 32.2
   },
   {
    "id": "li-26BZTQTEI3LP",
@@ -668,15 +755,15 @@
    "lng": 2.41762,
    "phone": "0534401798",
    "addressPublished": false,
-   "firstSeen": "2026-11-28T06:30:04+00:00",
-   "inSector": true,
-   "pricePerM2": 29.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ag313862-563278049"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-28T06:30:04+00:00",
+   "inSector": true,
+   "pricePerM2": 29.4
   },
   {
    "id": "li-26HXXDDHRXB9",
@@ -714,15 +801,15 @@
    "lng": 2.410151161203584,
    "phone": "0757921512",
    "addressPublished": true,
-   "firstSeen": "2026-11-26T18:00:06+00:00",
-   "inSector": true,
-   "pricePerM2": 31.7,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/immo-facile-61797743"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-26T18:00:06+00:00",
+   "inSector": true,
+   "pricePerM2": 31.7
   },
   {
    "id": "li-26HJBM7GVD32",
@@ -1018,15 +1105,15 @@
    "lng": 2.454880075830463,
    "phone": "0143944242",
    "addressPublished": true,
-   "firstSeen": "2026-11-20T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 30.1,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/ladresse-1-adresse-13915603"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-20T18:00:04+00:00",
+   "inSector": false,
+   "pricePerM2": 30.1
   },
   {
    "id": "li-26KITINF9SHY",
@@ -1069,6 +1156,48 @@
    "firstSeen": "2026-11-19T18:00:03+00:00",
    "inSector": true,
    "pricePerM2": 25.2
+  },
+  {
+   "id": "li-26XMJ27HYG3X",
+   "source": "SeLoger / Logic-Immo",
+   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26XMJ27HYG3X",
+   "price": 2000,
+   "chargesIncluded": true,
+   "surface": 66,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "94220",
+   "city": "Charenton-le-Pont",
+   "district": "Archeveche",
+   "floor": "3/6",
+   "energy": "C",
+   "title": "Un cocon de sérénité aux portes du Bois de Vincennes",
+   "description": "Imaginez-vous dans un appartement T3 spacieux et lumineux, baigné de lumière naturelle grâce à son exposition sud-est. Cet appartement de 62,10 m², situé au 5ème étage d'un immeuble de 6 étages, est le refuge idéal pour une vie moderne et confortable. À l'intérieur, vous découvrirez un espace de vie chaleureux et bien agencé. La cuisine aménagée et équipée, de type coin cuisine, est parfaite pour les amateurs de cuisine. Les ouvertures en aluminium et les portes à double vitrage garantissent un...",
+   "photo": "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
+   "photos": [
+    "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
+    "https://cdnihddipa.cloudimg.io/c/7/3/b/c73b3dac-df43-49d7-891c-4d0dc98caeff.jpg?ci_seal=ed78818944c153934a68d8b28f771c99f0a08140",
+    "https://cdnihddipa.cloudimg.io/c/2/a/8/c2a81830-dfbe-4240-b662-2143d2881f1a.jpg?ci_seal=bbfa367e7bc16356faaa773b5f72bc2f8f2aff0a",
+    "https://cdnihddipa.cloudimg.io/b/b/6/1/bb61276e-fc0a-4bed-97d4-96f0af7f1433.jpg?ci_seal=ae20302e64bea8db118e5e98645807e604e67a66",
+    "https://cdnihddipa.cloudimg.io/3/c/d/5/3cd5f03d-9960-4c8e-b19b-273cd828ad97.jpg?ci_seal=225d9c5a2a79f589211bf9bc49995930004ca0a1",
+    "https://cdnihddipa.cloudimg.io/b/8/e/0/b8e0cf22-e70f-44c9-b95f-7aca4af0d101.jpg?ci_seal=a6f3a19e8ebc2b8579c111124be9bda9f939274b",
+    "https://cdnihddipa.cloudimg.io/e/8/6/4/e86447a2-1159-4746-a880-63fcef88356b.jpg?ci_seal=deebd9952bae12d19339d91911d5cfce8d61f2c9",
+    "https://cdnihddipa.cloudimg.io/c/4/6/b/c46ba3db-42fc-4b5b-9c52-80e6a8f05878.jpg?ci_seal=11946d16cac56582c994fef623a626051fa5be3f",
+    "https://cdnihddipa.cloudimg.io/f/3/4/e/f34e9158-c996-4541-876f-52445526a9e1.jpg?ci_seal=70a8381827b59b1326a9218a5afa8438c4d561bb",
+    "https://cdnihddipa.cloudimg.io/6/1/1/9/6119ed8e-339e-4993-a85f-d4de1503c03f.jpg?ci_seal=40d792b8b18a6981a5e2e7e077660e6017388837"
+   ],
+   "published": "2026-11-19T04:22:00Z",
+   "updated": "2026-11-19T04:26:10.466Z",
+   "agency": "INSTANTiMMO - Jacky Merai",
+   "privateOwner": false,
+   "exclusive": true,
+   "lat": 48.82147,
+   "lng": 2.41311,
+   "phone": "0603017403",
+   "addressPublished": false,
+   "firstSeen": "2026-11-19T06:30:03+00:00",
+   "inSector": true,
+   "pricePerM2": 30.3
   },
   {
    "id": "li-26N6E9TI1V9I",
@@ -1121,54 +1250,6 @@
    "pricePerM2": 29.0
   },
   {
-   "id": "li-26XMJ27HYG3X",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26XMJ27HYG3X",
-   "price": 2000,
-   "chargesIncluded": true,
-   "surface": 66,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "94220",
-   "city": "Charenton-le-Pont",
-   "district": "Archeveche",
-   "floor": "3/6",
-   "energy": "C",
-   "title": "Un cocon de sérénité aux portes du Bois de Vincennes",
-   "description": "Imaginez-vous dans un appartement T3 spacieux et lumineux, baigné de lumière naturelle grâce à son exposition sud-est. Cet appartement de 62,10 m², situé au 5ème étage d'un immeuble de 6 étages, est le refuge idéal pour une vie moderne et confortable. À l'intérieur, vous découvrirez un espace de vie chaleureux et bien agencé. La cuisine aménagée et équipée, de type coin cuisine, est parfaite pour les amateurs de cuisine. Les ouvertures en aluminium et les portes à double vitrage garantissent un...",
-   "photo": "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/c/8/2/9/c8297ee8-e318-4306-be0d-db5d7b31d2f3.jpg?ci_seal=13591b2f83ec2a36c1ca5f73932cf012074de2c8",
-    "https://cdnihddipa.cloudimg.io/c/7/3/b/c73b3dac-df43-49d7-891c-4d0dc98caeff.jpg?ci_seal=ed78818944c153934a68d8b28f771c99f0a08140",
-    "https://cdnihddipa.cloudimg.io/c/2/a/8/c2a81830-dfbe-4240-b662-2143d2881f1a.jpg?ci_seal=bbfa367e7bc16356faaa773b5f72bc2f8f2aff0a",
-    "https://cdnihddipa.cloudimg.io/b/b/6/1/bb61276e-fc0a-4bed-97d4-96f0af7f1433.jpg?ci_seal=ae20302e64bea8db118e5e98645807e604e67a66",
-    "https://cdnihddipa.cloudimg.io/3/c/d/5/3cd5f03d-9960-4c8e-b19b-273cd828ad97.jpg?ci_seal=225d9c5a2a79f589211bf9bc49995930004ca0a1",
-    "https://cdnihddipa.cloudimg.io/b/8/e/0/b8e0cf22-e70f-44c9-b95f-7aca4af0d101.jpg?ci_seal=a6f3a19e8ebc2b8579c111124be9bda9f939274b",
-    "https://cdnihddipa.cloudimg.io/e/8/6/4/e86447a2-1159-4746-a880-63fcef88356b.jpg?ci_seal=deebd9952bae12d19339d91911d5cfce8d61f2c9",
-    "https://cdnihddipa.cloudimg.io/c/4/6/b/c46ba3db-42fc-4b5b-9c52-80e6a8f05878.jpg?ci_seal=11946d16cac56582c994fef623a626051fa5be3f",
-    "https://cdnihddipa.cloudimg.io/f/3/4/e/f34e9158-c996-4541-876f-52445526a9e1.jpg?ci_seal=70a8381827b59b1326a9218a5afa8438c4d561bb",
-    "https://cdnihddipa.cloudimg.io/6/1/1/9/6119ed8e-339e-4993-a85f-d4de1503c03f.jpg?ci_seal=40d792b8b18a6981a5e2e7e077660e6017388837"
-   ],
-   "published": "2026-11-18T12:49:16.176Z",
-   "updated": "2026-11-19T04:26:10.466Z",
-   "agency": "INSTANTiMMO - Jacky Merai",
-   "privateOwner": false,
-   "exclusive": true,
-   "lat": 48.82147,
-   "lng": 2.41311,
-   "phone": "0603017403",
-   "addressPublished": false,
-   "firstSeen": "2026-11-19T06:30:03+00:00",
-   "inSector": true,
-   "pricePerM2": 30.3,
-   "alsoOn": [
-    {
-     "source": "Bien'ici",
-     "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10742"
-    }
-   ]
-  },
-  {
    "id": "li-26JXPH8K3VHS",
    "source": "SeLoger / Logic-Immo",
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26JXPH8K3VHS",
@@ -1202,11 +1283,16 @@
    "agency": "CENTURY 21 LTC",
    "privateOwner": false,
    "exclusive": true,
-   "lng": 2.41787,
    "lat": 48.8245,
-   "approxPosition": true,
-   "addressPublished": false,
+   "lng": 2.41787,
    "phone": "0141791790",
+   "addressPublished": false,
+   "alsoOn": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/netty-instantimmo-appt-10742"
+    }
+   ],
    "firstSeen": "2026-12-03T06:30:05+00:00",
    "inSector": true,
    "pricePerM2": 30.5
@@ -1292,15 +1378,15 @@
    "lng": 2.41334,
    "phone": "0178902020",
    "addressPublished": false,
-   "firstSeen": "2026-11-18T18:00:02+00:00",
-   "inSector": true,
-   "pricePerM2": 30.4,
    "alsoOn": [
     {
      "source": "Bien'ici",
      "url": "https://www.bienici.com/annonce/guy-hoquet-immo-facile-7199601"
     }
-   ]
+   ],
+   "firstSeen": "2026-11-18T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 30.4
   },
   {
    "id": "li-26DPNFKHP91Z",
@@ -1425,45 +1511,6 @@
    "pricePerM2": 29.9
   },
   {
-   "id": "li-26D76A26VI48",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26D76A26VI48",
-   "price": 1900,
-   "chargesIncluded": true,
-   "surface": 62.1,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "94220",
-   "city": "Charenton-le-Pont",
-   "district": null,
-   "floor": "étage",
-   "energy": "E",
-   "title": "3 pièces",
-   "description": "Appartement 3 pièces très lumineux avec vue sur la place HENRI IV, composé d'une entrée, salle d'eau, pièce principale avec cuisine ouverte, 2 chambres. Chauffage et eau chaude individuels électriques.",
-   "photo": "https://cdnihddipa.cloudimg.io/d/d/2/f/dd2f1f92-de28-46ab-bc14-f6a039ea34e0.jpg?ci_seal=17086327fe3442574d77b97d9a87c8dbf671d3bb",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/d/d/2/f/dd2f1f92-de28-46ab-bc14-f6a039ea34e0.jpg?ci_seal=17086327fe3442574d77b97d9a87c8dbf671d3bb",
-    "https://cdnihddipa.cloudimg.io/9/d/7/d/9d7d22f8-9ccb-4ee5-acbd-e91ee78334d7.jpg?ci_seal=4751115f1ba6d87c766923db07687da6ca09cf18",
-    "https://cdnihddipa.cloudimg.io/a/a/f/a/aafa212f-13d6-43d8-81ae-56fafa30ea5e.jpg?ci_seal=ad6f7aa7c2add04f320d0193bcffbb48de3df71c",
-    "https://cdnihddipa.cloudimg.io/3/5/9/c/359c1183-6c6c-4d31-b070-a9749011fb10.jpg?ci_seal=79791203aedb7f393460a2a3811e63d0ac09eb07",
-    "https://cdnihddipa.cloudimg.io/b/1/0/5/b1059ac8-cb83-4d17-b37e-ac7453f064c8.jpg?ci_seal=e44d3a37557654cae349c53d44b251ade2405b46",
-    "https://cdnihddipa.cloudimg.io/9/6/0/9/96093bbc-0568-4f1f-a692-4e68ed21bfb5.jpg?ci_seal=b55543652cdf0508eb74ca3e9d1eecaec9437c2d",
-    "https://cdnihddipa.cloudimg.io/9/6/1/8/9618bbb0-6a92-436d-8b97-25f135d2c3bd.jpg?ci_seal=2627dfbea9295f2c305c8e76e6d068bdd4c0fc7a"
-   ],
-   "published": "2026-11-02T16:48:00Z",
-   "updated": "2026-12-02T13:16:11.89Z",
-   "agency": "EPPLER IMMOBILIERE",
-   "privateOwner": false,
-   "exclusive": false,
-   "lat": 48.82176,
-   "lng": 2.41334,
-   "phone": "0148932767",
-   "addressPublished": false,
-   "firstSeen": "2026-11-15T17:16:21+00:00",
-   "inSector": true,
-   "pricePerM2": 30.6
-  },
-  {
    "id": "li-269G69TT12IP",
    "source": "SeLoger / Logic-Immo",
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/269G69TT12IP",
@@ -1491,7 +1538,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-12-03T02:26:11.987Z",
+   "updated": "2026-12-03T17:26:12.709Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -1673,7 +1720,7 @@
    "id": "li-24JD1NYY9LAD",
    "source": "SeLoger / Logic-Immo",
    "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/24JD1NYY9LAD",
-   "price": 2670,
+   "price": 2630,
    "chargesIncluded": true,
    "surface": 65,
    "rooms": 3,
@@ -1712,7 +1759,7 @@
     "https://cdnihddipa.cloudimg.io/5/2/e/2/52e278d0-fcaa-47e3-ac77-b98b0372d550.jpg?ci_seal=64121212223f249890b14d135434ff240234f234"
    ],
    "published": "2024-02-01T14:23:00Z",
-   "updated": "2026-12-02T14:31:13.735Z",
+   "updated": "2026-12-03T14:16:08.116Z",
    "agency": "UKIO FRANCE",
    "privateOwner": false,
    "exclusive": true,
@@ -1721,9 +1768,9 @@
    "phone": null,
    "addressPublished": true,
    "firstSeen": "2026-11-15T17:16:21+00:00",
-   "priceDrop": 20,
+   "priceDrop": 40,
    "inSector": true,
-   "pricePerM2": 41.1
+   "pricePerM2": 40.5
   }
  ]
 }
