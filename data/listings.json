@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T19:38:35+00:00",
- "count": 46,
+ "updated": "2026-12-05T06:30:04+00:00",
+ "count": 44,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -12,9 +12,7 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [
-  "PAP"
- ],
+ "errors": [],
  "listings": [
   {
    "id": "li-261HU6VSBKYB",
@@ -44,15 +42,20 @@
     "https://cdnihddipa.cloudimg.io/7/e/7/c/7e7cc145-142a-4102-aea9-6059cc7f42ac.jpg?ci_seal=792386b0d2b6c0075b9aae3895df1034dab03857"
    ],
    "published": "2026-12-04T18:37:00Z",
-   "updated": "2026-12-04T18:41:10.559Z",
+   "updated": "2026-12-05T01:46:21.091Z",
    "agency": "SAMCOGER",
    "privateOwner": false,
    "exclusive": true,
-   "lng": 2.410151161203584,
    "lat": 48.82362225567717,
-   "approxPosition": false,
-   "addressPublished": true,
+   "lng": 2.410151161203584,
    "phone": "0142361585",
+   "addressPublished": true,
+   "alsoOn": [
+    {
+     "source": "Bien'ici",
+     "url": "https://www.bienici.com/annonce/immo-facile-61844965"
+    }
+   ],
    "firstSeen": "2026-12-04T19:38:35+00:00",
    "inSector": true,
    "pricePerM2": 29.7
@@ -102,15 +105,14 @@
     "https://cdnihddipa.cloudimg.io/5/0/a/f/50af7f92-f945-44cb-af2b-0a50cf5c1949.jpg?ci_seal=f2192c5057ae5975bcb0d668b60cc45389888dbb"
    ],
    "published": "2026-12-04T18:04:00Z",
-   "updated": "2026-12-04T18:06:06.419Z",
+   "updated": "2026-12-05T01:46:21.919Z",
    "agency": "VINCENNES ET VOUS",
    "privateOwner": false,
    "exclusive": true,
-   "lng": 2.435095580013015,
    "lat": 48.84602897243703,
-   "approxPosition": false,
-   "addressPublished": true,
+   "lng": 2.435095580013015,
    "phone": null,
+   "addressPublished": true,
    "firstSeen": "2026-12-04T19:38:35+00:00",
    "inSector": true,
    "pricePerM2": 39.6
@@ -153,7 +155,7 @@
     "https://cdnihddipa.cloudimg.io/c/6/b/3/c6b35bb3-0b22-477f-92dc-cdb300c2e633.jpg?ci_seal=c0ffd1496a5e5ecd897b6b5294648311ceb2072c"
    ],
    "published": "2026-12-04T15:36:00Z",
-   "updated": "2026-12-04T16:21:16.394Z",
+   "updated": "2026-12-05T01:51:29.888Z",
    "agency": "GUY HOQUET DAUMESNIL",
    "privateOwner": false,
    "exclusive": false,
@@ -203,7 +205,7 @@
     "https://cdnihddipa.cloudimg.io/7/e/a/9/7ea9da86-9782-4613-aa6e-176a039111e8.jpg?ci_seal=a17d62db7824c267ae5440272b7a34355f8bdfa7"
    ],
    "published": "2026-12-04T15:36:00Z",
-   "updated": "2026-12-04T16:21:14.823Z",
+   "updated": "2026-12-05T02:01:34.916Z",
    "agency": "L'ADRESSE PARIS 12 REUILLY",
    "privateOwner": false,
    "exclusive": false,
@@ -247,7 +249,7 @@
     "https://cdnihddipa.cloudimg.io/8/9/b/b/89bb760a-8844-4903-ace0-e247a036456d.jpg?ci_seal=f5d1694e1f014a524898b8238b494706158ef2b1"
    ],
    "published": "2026-12-04T15:05:00Z",
-   "updated": "2026-12-04T16:26:09.035Z",
+   "updated": "2026-12-05T01:31:17.597Z",
    "agency": "EIFFEL IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -290,7 +292,7 @@
     "https://cdnihddipa.cloudimg.io/e/a/9/6/ea96154d-49ad-4ca3-96a2-1fdc553efa39.jpg?ci_seal=836ebf50662ad97321ef6a14416c1a82c581ecc7"
    ],
    "published": "2026-12-04T14:39:00Z",
-   "updated": "2026-12-04T14:46:14.034Z",
+   "updated": "2026-12-05T01:41:17.473Z",
    "agency": "SAFAR",
    "privateOwner": false,
    "exclusive": false,
@@ -422,7 +424,7 @@
    "floor": null,
    "energy": "E",
    "title": "Appartement de 63m2 à louer sur Paris 12",
-   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € disponible le 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit de vous in...",
+   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € libre le 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit de vous inscrir...",
    "photo": "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
    "photos": [
     "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
@@ -437,7 +439,7 @@
     "https://cdnihddipa.cloudimg.io/2/e/a/b/2eab32b6-fc11-42da-957f-a16c6d592a7f.jpg?ci_seal=3c502205ff256b35e6630eae3c41b6716e1dc2ba"
    ],
    "published": "2026-12-04T06:47:00Z",
-   "updated": "2026-12-04T06:51:10.85Z",
+   "updated": "2026-12-05T04:21:07.809Z",
    "agency": "LocService fr",
    "privateOwner": false,
    "exclusive": false,
@@ -592,14 +594,18 @@
    "description": "Idéalement situé avenue Daumesnil, au cœur d'un quartier recherché du 12ème arrondissement, découvrez ce superbe appartement de 68 m², entièrement rénové, meublé et équipé, au 4ème étage avec ascenseur d'un bel immeuble haussmannien parfaitement entretenu. Alliant élégance parisienne et confort contemporain, cet appartement séduit par son cachet exceptionnel : parquet, moulures, belle hauteur sous plafond et prestations modernes. Il se compose d'une élégante galerie d'entrée, d'un beau séjour l...",
    "photo": "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
    "photos": [
-    "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
-    "https://cdnihddipa.cloudimg.io/9/6/0/8/9608952b-65a3-473e-97c8-72b76d2567e1.png?ci_seal=d36a521020cf7ad2a24c63b7281dd11ac38a9b3c",
-    "https://cdnihddipa.cloudimg.io/8/9/e/e/89ee39c1-b0a2-4e93-857b-78bc4e889678.png?ci_seal=fbee7c53813690d70cae06ddb697d46a20299598",
-    "https://cdnihddipa.cloudimg.io/7/e/4/1/7e4179cc-3a61-4a69-b741-19ac75cb620b.png?ci_seal=e8151f10fb39848a2e9cabed96b06e46503fccb6",
-    "https://cdnihddipa.cloudimg.io/2/2/7/6/227674a6-e19a-4b3b-965d-d76726538987.png?ci_seal=ed22a9dd8c81ec0d9d7eb968988116c02ed881b6",
-    "https://cdnihddipa.cloudimg.io/6/a/f/e/6afe76d7-4754-4b31-a4d8-33e2c5c7e8f5.png?ci_seal=1acc927d63587c7af3a7bbe7abcf6be47e863010",
-    "https://cdnihddipa.cloudimg.io/a/b/5/3/ab53d14f-d3e5-40a7-876e-0f835a1767d6.png?ci_seal=78b37d2f120573ca46cdc345ea366a520196f005",
-    "https://cdnihddipa.cloudimg.io/f/9/9/a/f99a10f7-40c7-4f57-b6ba-eabd33053f37.png?ci_seal=fb34c0abd5c1848d860bf07537e3eb6372c1cde5"
+    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
    ],
    "published": "2026-12-02T16:47:00Z",
    "updated": "2026-12-03T02:26:23.504Z",
@@ -610,6 +616,12 @@
    "lng": 2.399473,
    "phone": "0661194453",
    "addressPublished": false,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ],
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 44.1
@@ -656,47 +668,6 @@
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": false,
    "pricePerM2": 33.1
-  },
-  {
-   "id": "li-265LJTWZRAK1",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/265LJTWZRAK1",
-   "price": 1950,
-   "chargesIncluded": true,
-   "surface": 60.65,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "94300",
-   "city": "Vincennes",
-   "district": "Saint Louis-République",
-   "floor": "4/5",
-   "energy": "E",
-   "title": "Vincennes   3 pièces refait à neuf, 4e étage, seul sur le palier",
-   "description": "PREMIER CONTACT PAR MAIL UNIQUEMENT Ce 3 pièces de 60,65 m² habitables est à louer au 4e étage d'un immeuble ancien de l'avenue de Paris. C'est le seul logement du palier. Entièrement rénové, il garde le charme de l'ancien : moulures, parquet en chêne et cheminées en marbre. Il se compose d'un séjour lumineux sur l'avenue et d'une cuisine neuve séparée par une verrière. Il compte deux chambres, dont une avec cheminée. La salle d'eau a une fenêtre et une finition soignée : douche à l'italienne, ...",
-   "photo": "https://cdnihddipa.cloudimg.io/0/0/2/1/00218612-0e0c-4651-b99a-3842eea7d16d.jpg?ci_seal=5f3e3b371e9901a6786d69552523bb05bcca9900",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/0/0/2/1/00218612-0e0c-4651-b99a-3842eea7d16d.jpg?ci_seal=5f3e3b371e9901a6786d69552523bb05bcca9900",
-    "https://cdnihddipa.cloudimg.io/3/7/8/3/3783fde2-522a-4301-b8ec-6411514caac9.jpg?ci_seal=7eb6eb1bf8a3e13eebe601409d96d42120fc14a8",
-    "https://cdnihddipa.cloudimg.io/5/5/a/9/55a98c3f-1ba0-44a5-ac3c-c920a6f83963.jpg?ci_seal=ad3c4cfd891c8ffa7749a40654ddd8251d5eef40",
-    "https://cdnihddipa.cloudimg.io/9/5/b/7/95b75fb5-b270-4b3d-832d-be599221fd35.jpg?ci_seal=1281b032e5f485ba83951acbdc9b393833ad8833",
-    "https://cdnihddipa.cloudimg.io/2/3/0/7/2307670f-d577-48a0-b80a-d877120c4406.jpg?ci_seal=00fdf6e9d839860aaff953ea4c26c722dc33dd00",
-    "https://cdnihddipa.cloudimg.io/8/a/6/f/8a6f0923-f738-4a06-95af-574393191a14.jpg?ci_seal=d16c372777a9319f2e9aa2947b36132a3762cb7a",
-    "https://cdnihddipa.cloudimg.io/0/2/8/e/028eb113-368f-4cd8-b8eb-66d6b76978aa.jpg?ci_seal=13a61a3910c5fb088f255a0942ff2b489c1cc649",
-    "https://cdnihddipa.cloudimg.io/0/c/3/6/0c361c42-4270-4169-9779-cf24f5a93a27.jpg?ci_seal=da6bc0d7be18bc95d0fa779be2e2ed63b6a4ca53",
-    "https://cdnihddipa.cloudimg.io/4/1/a/d/41ad3756-f572-4fff-ab15-8dcbefeae0a4.jpg?ci_seal=251eb630c0816a516ffa8d661525bc7c8e83ee19"
-   ],
-   "published": "2026-12-01T17:43:00Z",
-   "updated": "2026-12-04T01:46:21.829Z",
-   "agency": "Real Estag",
-   "privateOwner": false,
-   "exclusive": false,
-   "lat": 48.8461950902641,
-   "lng": 2.421253439800017,
-   "phone": "0688885100",
-   "addressPublished": true,
-   "firstSeen": "2026-12-01T18:00:03+00:00",
-   "inSector": true,
-   "pricePerM2": 32.2
   },
   {
    "id": "li-26QMLBARDHX5",
@@ -908,7 +879,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-12-04T16:26:11.647Z",
+   "updated": "2026-12-05T02:16:38.948Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -1015,52 +986,6 @@
    "firstSeen": "2026-11-28T06:30:04+00:00",
    "inSector": true,
    "pricePerM2": 29.4
-  },
-  {
-   "id": "li-26HXXDDHRXB9",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26HXXDDHRXB9",
-   "price": 2370,
-   "chargesIncluded": true,
-   "surface": 74.65,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "94220",
-   "city": "Charenton-le-Pont",
-   "district": "Conflans",
-   "floor": "2/9",
-   "energy": "D",
-   "title": "* Appartement de 3 pièces, 74.65 m², Charenton Centre",
-   "description": "Charenton le Pont Dans une résidence sécurisée avec gardien et espace vert, appartement 3 pièces en parfait état comprenant : une entrée, un double living , deux chambres donnant sur un grand jardin au calme, une cuisine aménagée et une salle de bains avec vasque, baignoire et WC. Un placard et nombreux rangements. Eau chaude et chauffage collectif. Une cave complète ce bien. Métro: Charenton Ecole Ligne 8 à 2 minutes à pied. Bois de Vincennes: 2 minutes à pied. Au pieds des commerces et à prox...",
-   "photo": "https://cdnihddipa.cloudimg.io/b/1/e/f/b1ef7fc3-8ffd-49b4-bf92-c3cda2a06349.jpg?ci_seal=94cf31577ad2b64c0e109d075deb7d7b008fb3de",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/b/1/e/f/b1ef7fc3-8ffd-49b4-bf92-c3cda2a06349.jpg?ci_seal=94cf31577ad2b64c0e109d075deb7d7b008fb3de",
-    "https://cdnihddipa.cloudimg.io/a/d/9/c/ad9c8613-8d4d-4671-b36e-adb512386c60.jpg?ci_seal=4d57b2a1c90b7e5ca6fd250f937efe8719ce2f47",
-    "https://cdnihddipa.cloudimg.io/6/3/2/e/632eccc0-b5a8-4383-a813-2831e456b471.jpg?ci_seal=63a949f395c71c77fb20587aa31ef8a7bfc5cd3e",
-    "https://cdnihddipa.cloudimg.io/8/0/e/6/80e6a37e-5335-41b6-a671-eec01e9ca563.jpg?ci_seal=742595f3834e07eb3e0c02b6a9af0223b6016969",
-    "https://cdnihddipa.cloudimg.io/b/3/1/9/b319b65a-ffd1-4784-8ce7-dc04964502a0.jpg?ci_seal=09b2ce5e0fa69b2c2c822cb89fc97956ff4c755d",
-    "https://cdnihddipa.cloudimg.io/3/0/3/0/30309bf0-bc0d-48c5-bd6b-322fa86564fe.jpg?ci_seal=9695d8fe6431277c90b976aecdc5f60d7c5596b3",
-    "https://cdnihddipa.cloudimg.io/6/0/1/c/601cac09-efbf-44f7-82a9-eee1ce7066a9.jpg?ci_seal=04373346bcb00dda4a9efb09ec2af090cf3d0b50",
-    "https://cdnihddipa.cloudimg.io/a/8/3/5/a83565ee-5489-4c65-bc8a-53c49b009a20.jpg?ci_seal=1b00489e0aece02ec6d08df67bbd722a0d083d97"
-   ],
-   "published": "2026-11-26T16:38:00Z",
-   "updated": "2026-12-02T01:56:20.422Z",
-   "agency": "SAMCOGER",
-   "privateOwner": false,
-   "exclusive": true,
-   "lat": 48.82362225567717,
-   "lng": 2.410151161203584,
-   "phone": "0757921512",
-   "addressPublished": true,
-   "alsoOn": [
-    {
-     "source": "Bien'ici",
-     "url": "https://www.bienici.com/annonce/immo-facile-61797743"
-    }
-   ],
-   "firstSeen": "2026-11-26T18:00:06+00:00",
-   "inSector": true,
-   "pricePerM2": 31.7
   },
   {
    "id": "li-26HJBM7GVD32",
@@ -1669,7 +1594,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-12-04T01:36:16.425Z",
+   "updated": "2026-12-05T01:41:16.649Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1789,7 +1714,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-12-04T16:16:19.003Z",
+   "updated": "2026-12-05T01:41:10.176Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -1832,7 +1757,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-12-04T02:21:39.658Z",
+   "updated": "2026-12-05T01:36:15.104Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
