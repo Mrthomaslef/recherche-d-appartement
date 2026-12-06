@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:30:05+00:00",
+ "updated": "2026-12-06T18:00:06+00:00",
  "count": 42,
  "criteria": {
   "minRooms": 3,
@@ -12,7 +12,9 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [],
+ "errors": [
+  "PAP"
+ ],
  "listings": [
   {
    "id": "li-261HU6VSBKYB",
@@ -494,18 +496,14 @@
    "description": "Idéalement situé avenue Daumesnil, au cœur d'un quartier recherché du 12ème arrondissement, découvrez ce superbe appartement de 68 m², entièrement rénové, meublé et équipé, au 4ème étage avec ascenseur d'un bel immeuble haussmannien parfaitement entretenu. Alliant élégance parisienne et confort contemporain, cet appartement séduit par son cachet exceptionnel : parquet, moulures, belle hauteur sous plafond et prestations modernes. Il se compose d'une élégante galerie d'entrée, d'un beau séjour l...",
    "photo": "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
    "photos": [
-    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
+    "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
+    "https://cdnihddipa.cloudimg.io/9/6/0/8/9608952b-65a3-473e-97c8-72b76d2567e1.png?ci_seal=d36a521020cf7ad2a24c63b7281dd11ac38a9b3c",
+    "https://cdnihddipa.cloudimg.io/8/9/e/e/89ee39c1-b0a2-4e93-857b-78bc4e889678.png?ci_seal=fbee7c53813690d70cae06ddb697d46a20299598",
+    "https://cdnihddipa.cloudimg.io/7/e/4/1/7e4179cc-3a61-4a69-b741-19ac75cb620b.png?ci_seal=e8151f10fb39848a2e9cabed96b06e46503fccb6",
+    "https://cdnihddipa.cloudimg.io/2/2/7/6/227674a6-e19a-4b3b-965d-d76726538987.png?ci_seal=ed22a9dd8c81ec0d9d7eb968988116c02ed881b6",
+    "https://cdnihddipa.cloudimg.io/6/a/f/e/6afe76d7-4754-4b31-a4d8-33e2c5c7e8f5.png?ci_seal=1acc927d63587c7af3a7bbe7abcf6be47e863010",
+    "https://cdnihddipa.cloudimg.io/a/b/5/3/ab53d14f-d3e5-40a7-876e-0f835a1767d6.png?ci_seal=78b37d2f120573ca46cdc345ea366a520196f005",
+    "https://cdnihddipa.cloudimg.io/f/9/9/a/f99a10f7-40c7-4f57-b6ba-eabd33053f37.png?ci_seal=fb34c0abd5c1848d860bf07537e3eb6372c1cde5"
    ],
    "published": "2026-12-02T16:47:00Z",
    "updated": "2026-12-03T02:26:23.504Z",
@@ -516,12 +514,6 @@
    "lng": 2.399473,
    "phone": "0661194453",
    "addressPublished": false,
-   "alsoOn": [
-    {
-     "source": "PAP (particulier)",
-     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
-    }
-   ],
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 44.1
