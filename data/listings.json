@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T19:09:23+00:00",
- "count": 43,
+ "updated": "2026-12-06T06:30:05+00:00",
+ "count": 42,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -12,9 +12,7 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [
-  "PAP"
- ],
+ "errors": [],
  "listings": [
   {
    "id": "li-261HU6VSBKYB",
@@ -44,7 +42,7 @@
     "https://cdnihddipa.cloudimg.io/7/e/7/c/7e7cc145-142a-4102-aea9-6059cc7f42ac.jpg?ci_seal=792386b0d2b6c0075b9aae3895df1034dab03857"
    ],
    "published": "2026-12-04T18:37:00Z",
-   "updated": "2026-12-05T09:06:12.147Z",
+   "updated": "2026-12-06T01:35:17.071Z",
    "agency": "SAMCOGER",
    "privateOwner": false,
    "exclusive": true,
@@ -95,7 +93,7 @@
     "https://cdnihddipa.cloudimg.io/5/0/a/f/50af7f92-f945-44cb-af2b-0a50cf5c1949.jpg?ci_seal=f2192c5057ae5975bcb0d668b60cc45389888dbb"
    ],
    "published": "2026-12-04T18:04:00Z",
-   "updated": "2026-12-05T17:46:07.458Z",
+   "updated": "2026-12-06T01:41:21.081Z",
    "agency": "VINCENNES ET VOUS",
    "privateOwner": false,
    "exclusive": true,
@@ -145,7 +143,7 @@
     "https://cdnihddipa.cloudimg.io/c/6/b/3/c6b35bb3-0b22-477f-92dc-cdb300c2e633.jpg?ci_seal=c0ffd1496a5e5ecd897b6b5294648311ceb2072c"
    ],
    "published": "2026-12-04T15:36:00Z",
-   "updated": "2026-12-05T06:51:09.135Z",
+   "updated": "2026-12-06T02:06:29.562Z",
    "agency": "GUY HOQUET DAUMESNIL",
    "privateOwner": false,
    "exclusive": false,
@@ -195,7 +193,7 @@
     "https://cdnihddipa.cloudimg.io/7/e/a/9/7ea9da86-9782-4613-aa6e-176a039111e8.jpg?ci_seal=a17d62db7824c267ae5440272b7a34355f8bdfa7"
    ],
    "published": "2026-12-04T15:36:00Z",
-   "updated": "2026-12-05T07:31:08.112Z",
+   "updated": "2026-12-06T01:51:22.537Z",
    "agency": "L'ADRESSE PARIS 12 REUILLY",
    "privateOwner": false,
    "exclusive": false,
@@ -238,7 +236,7 @@
     "https://cdnihddipa.cloudimg.io/e/a/9/6/ea96154d-49ad-4ca3-96a2-1fdc553efa39.jpg?ci_seal=836ebf50662ad97321ef6a14416c1a82c581ecc7"
    ],
    "published": "2026-12-04T14:39:00Z",
-   "updated": "2026-12-05T09:41:05.394Z",
+   "updated": "2026-12-06T01:31:17.445Z",
    "agency": "SAFAR",
    "privateOwner": false,
    "exclusive": false,
@@ -370,7 +368,7 @@
    "floor": null,
    "energy": "E",
    "title": "Appartement de 63m2 à louer sur Paris 12",
-   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € libre le 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit de vous inscrir...",
+   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € disponible le 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit de vous in...",
    "photo": "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
    "photos": [
     "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
@@ -385,7 +383,7 @@
     "https://cdnihddipa.cloudimg.io/2/e/a/b/2eab32b6-fc11-42da-957f-a16c6d592a7f.jpg?ci_seal=3c502205ff256b35e6630eae3c41b6716e1dc2ba"
    ],
    "published": "2026-12-04T06:47:00Z",
-   "updated": "2026-12-05T04:21:07.809Z",
+   "updated": "2026-12-06T04:51:08.036Z",
    "agency": "LocService fr",
    "privateOwner": false,
    "exclusive": false,
@@ -437,50 +435,6 @@
    "firstSeen": "2026-12-04T06:30:01+00:00",
    "inSector": false,
    "pricePerM2": 34.8
-  },
-  {
-   "id": "li-26FRQ1RETPTJ",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26FRQ1RETPTJ",
-   "price": 1627,
-   "chargesIncluded": true,
-   "surface": 60,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12ème arrondissement",
-   "district": "Jardin de Reuilly",
-   "floor": "1/5",
-   "energy": "D",
-   "title": "F2 non meublé",
-   "description": "Au 2 rue du charolais bel immeuble de haut standing au 1 er étage un F3 non meublé comprenant entrée un living deux chambres une salle d'eau wc une cuisine aménagée Pour réserver un créneau de visite merci de vous rendre sur le site du cabinet Poillot section location (lien de réservation en rouge en haut de la page), ou ou via Jinka de cliquer sur contacter l'agence. Après avoir complété le formulaire vous recevrez un mail vous permettant de vous inscrire à la visite. MERCI DE COMPLETER LA PAR...",
-   "photo": "https://cdnihddipa.cloudimg.io/9/b/4/6/9b463e12-db05-4c05-87e4-f67aa12e108d.jpg?ci_seal=48a0c2d60871caee8e19efa87e1884f310eef1db",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/9/b/4/6/9b463e12-db05-4c05-87e4-f67aa12e108d.jpg?ci_seal=48a0c2d60871caee8e19efa87e1884f310eef1db",
-    "https://cdnihddipa.cloudimg.io/e/a/6/2/ea6287a4-a582-4e50-b149-b6419f05840a.jpg?ci_seal=cfdab47bf0dff4401845e211d0a1259521e95e32",
-    "https://cdnihddipa.cloudimg.io/b/f/0/a/bf0a4756-e9ac-445e-ac57-7a4ab47aa94a.jpg?ci_seal=a6a29b4dfbc04feae20f7080d4df019837dc3cff",
-    "https://cdnihddipa.cloudimg.io/3/a/d/5/3ad5f63c-9c25-4e81-84bd-3bb69d4b9320.jpg?ci_seal=c589c26c78a2e63aba23869047cf27d9669189b2",
-    "https://cdnihddipa.cloudimg.io/9/8/b/d/98bd86e7-a8c4-4724-974f-0dcad9d5a603.jpg?ci_seal=a87269894c57fe07c855afb64a70654bcdfa64cc",
-    "https://cdnihddipa.cloudimg.io/a/1/a/9/a1a9d1c0-6934-4bac-8a24-8f20bc745f1d.jpg?ci_seal=3a051685fdfc9c281aa61069a10b61548aeeeea5",
-    "https://cdnihddipa.cloudimg.io/1/d/1/0/1d10d8ed-3736-403c-972d-99fb5982ae8f.jpg?ci_seal=dd32f1e3319db701df04428224196f05bfd2e34e",
-    "https://cdnihddipa.cloudimg.io/b/b/c/4/bbc4ac4e-107f-4430-ad02-d478c70b2ac1.jpg?ci_seal=1a7795b4c6b36f5a14ec0d7f57b64677fdb33931",
-    "https://cdnihddipa.cloudimg.io/4/5/6/5/45658c36-696e-4341-9c3f-042b32951847.jpg?ci_seal=85e9bb21874c305b85c5bdee6914455cc05ccd8d",
-    "https://cdnihddipa.cloudimg.io/7/3/2/e/732eb61c-9397-419f-8dff-b996d35d5c57.jpg?ci_seal=7ab5125b3c83b52833af2bbcc730aa4e5e42efc5",
-    "https://cdnihddipa.cloudimg.io/f/e/a/5/fea52b2b-ac6b-44ac-aa67-0eee08f2be9c.jpg?ci_seal=6747af191a399a3f27138cf6243c21fac18a4d47",
-    "https://cdnihddipa.cloudimg.io/f/5/5/d/f55d3938-e79d-48f9-811d-84cd2849b1cb.jpg?ci_seal=a3dded77d4786d921736103a6b73fe721dc88ad2"
-   ],
-   "published": "2026-12-03T17:37:00Z",
-   "updated": "2026-12-03T17:41:08.662Z",
-   "agency": "CABINET POILLOT",
-   "privateOwner": false,
-   "exclusive": true,
-   "lat": 48.83930576294598,
-   "lng": 2.387874738787988,
-   "phone": "0668539879",
-   "addressPublished": true,
-   "firstSeen": "2026-12-03T18:00:03+00:00",
-   "inSector": false,
-   "pricePerM2": 27.1
   },
   {
    "id": "li-268TEHBCJ83T",
@@ -540,14 +494,18 @@
    "description": "Idéalement situé avenue Daumesnil, au cœur d'un quartier recherché du 12ème arrondissement, découvrez ce superbe appartement de 68 m², entièrement rénové, meublé et équipé, au 4ème étage avec ascenseur d'un bel immeuble haussmannien parfaitement entretenu. Alliant élégance parisienne et confort contemporain, cet appartement séduit par son cachet exceptionnel : parquet, moulures, belle hauteur sous plafond et prestations modernes. Il se compose d'une élégante galerie d'entrée, d'un beau séjour l...",
    "photo": "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
    "photos": [
-    "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
-    "https://cdnihddipa.cloudimg.io/9/6/0/8/9608952b-65a3-473e-97c8-72b76d2567e1.png?ci_seal=d36a521020cf7ad2a24c63b7281dd11ac38a9b3c",
-    "https://cdnihddipa.cloudimg.io/8/9/e/e/89ee39c1-b0a2-4e93-857b-78bc4e889678.png?ci_seal=fbee7c53813690d70cae06ddb697d46a20299598",
-    "https://cdnihddipa.cloudimg.io/7/e/4/1/7e4179cc-3a61-4a69-b741-19ac75cb620b.png?ci_seal=e8151f10fb39848a2e9cabed96b06e46503fccb6",
-    "https://cdnihddipa.cloudimg.io/2/2/7/6/227674a6-e19a-4b3b-965d-d76726538987.png?ci_seal=ed22a9dd8c81ec0d9d7eb968988116c02ed881b6",
-    "https://cdnihddipa.cloudimg.io/6/a/f/e/6afe76d7-4754-4b31-a4d8-33e2c5c7e8f5.png?ci_seal=1acc927d63587c7af3a7bbe7abcf6be47e863010",
-    "https://cdnihddipa.cloudimg.io/a/b/5/3/ab53d14f-d3e5-40a7-876e-0f835a1767d6.png?ci_seal=78b37d2f120573ca46cdc345ea366a520196f005",
-    "https://cdnihddipa.cloudimg.io/f/9/9/a/f99a10f7-40c7-4f57-b6ba-eabd33053f37.png?ci_seal=fb34c0abd5c1848d860bf07537e3eb6372c1cde5"
+    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
    ],
    "published": "2026-12-02T16:47:00Z",
    "updated": "2026-12-03T02:26:23.504Z",
@@ -558,6 +516,12 @@
    "lng": 2.399473,
    "phone": "0661194453",
    "addressPublished": false,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ],
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 44.1
@@ -815,7 +779,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-12-05T02:16:38.948Z",
+   "updated": "2026-12-06T02:01:46.64Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -1016,10 +980,11 @@
     "https://cdnihddipa.cloudimg.io/a/1/6/7/a167cee6-90e2-42ec-9a70-54976ddcd948.jpg?ci_seal=72288c026bfb57e4c1248009a31189a437ab2028",
     "https://cdnihddipa.cloudimg.io/4/8/7/3/4873598f-a30f-4fe8-b1fc-a30f1f750113.jpg?ci_seal=5b1391e89415c34161279d2cdddd2f13a46a93e0",
     "https://cdnihddipa.cloudimg.io/7/8/2/9/78290abf-fe37-4aa9-be23-7a1e8aca834b.jpg?ci_seal=7f0cd0c7a41143b9a9d4d859c17398c92d46a5e5",
-    "https://cdnihddipa.cloudimg.io/a/6/5/9/a659c882-9da8-4bfa-b250-b2e89a280bb1.jpg?ci_seal=95cd1fd700989c1257a60f22275890da8f32f4e0"
+    "https://cdnihddipa.cloudimg.io/a/6/5/9/a659c882-9da8-4bfa-b250-b2e89a280bb1.jpg?ci_seal=95cd1fd700989c1257a60f22275890da8f32f4e0",
+    "https://cdnihddipa.cloudimg.io/9/8/0/4/980422e3-ada9-4a0b-85e2-c5fc49988b42.jpg?ci_seal=e1208edfb2dbb3f3145e070408567cb149896f54"
    ],
    "published": "2026-11-25T03:00:00Z",
-   "updated": "2026-12-02T03:51:11.244Z",
+   "updated": "2026-12-06T02:50:13.302Z",
    "agency": "CENTURY 21 MICHEL BIZOT",
    "privateOwner": false,
    "exclusive": true,
@@ -1530,7 +1495,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-12-05T01:41:16.649Z",
+   "updated": "2026-12-06T02:01:46.272Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1650,7 +1615,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-12-05T01:41:10.176Z",
+   "updated": "2026-12-06T01:35:15.902Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -1693,7 +1658,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-12-05T01:36:15.104Z",
+   "updated": "2026-12-06T02:06:21.336Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
