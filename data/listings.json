@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T00:23:01+00:00",
- "count": 42,
+ "updated": "2026-12-08T06:30:01+00:00",
+ "count": 41,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -49,15 +49,14 @@
     "https://cdnihddipa.cloudimg.io/4/8/4/6/48465b05-368c-4b5a-a2ce-20a446220ab8.jpg?ci_seal=80f9eba79beaf99035c129a7eabd1c548358cc46"
    ],
    "published": "2026-12-07T20:08:00Z",
-   "updated": "2026-12-07T20:11:10.764Z",
+   "updated": "2026-12-08T02:11:22.958Z",
    "agency": "VINCENNES ET VOUS",
    "privateOwner": false,
    "exclusive": true,
-   "lng": 2.437734830317758,
    "lat": 48.8472018352697,
-   "approxPosition": false,
-   "addressPublished": true,
+   "lng": 2.437734830317758,
    "phone": null,
+   "addressPublished": true,
    "firstSeen": "2026-12-08T00:23:01+00:00",
    "inSector": true,
    "pricePerM2": 37.3
@@ -149,7 +148,7 @@
     "https://cdnihddipa.cloudimg.io/3/4/2/2/3422a288-ed32-4b02-9118-7af5bc70e0cd.jpg?ci_seal=1ed461b4886ab98cf21421b6e89a8b102eb34080"
    ],
    "published": "2026-12-07T08:24:00Z",
-   "updated": "2026-12-07T10:20:12.192Z",
+   "updated": "2026-12-08T01:46:19.734Z",
    "agency": "ARMON IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -340,7 +339,7 @@
     "https://cdnihddipa.cloudimg.io/7/e/a/9/7ea9da86-9782-4613-aa6e-176a039111e8.jpg?ci_seal=a17d62db7824c267ae5440272b7a34355f8bdfa7"
    ],
    "published": "2026-12-04T15:36:00Z",
-   "updated": "2026-12-07T10:16:09.948Z",
+   "updated": "2026-12-08T02:16:49.966Z",
    "agency": "L'ADRESSE PARIS 12 REUILLY",
    "privateOwner": false,
    "exclusive": false,
@@ -472,7 +471,7 @@
     "https://cdnihddipa.cloudimg.io/2/e/a/b/2eab32b6-fc11-42da-957f-a16c6d592a7f.jpg?ci_seal=3c502205ff256b35e6630eae3c41b6716e1dc2ba"
    ],
    "published": "2026-12-04T06:47:00Z",
-   "updated": "2026-12-07T04:26:16.574Z",
+   "updated": "2026-12-08T02:16:50.071Z",
    "agency": "LocService fr",
    "privateOwner": false,
    "exclusive": false,
@@ -815,7 +814,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-12-07T17:15:09.62Z",
+   "updated": "2026-12-08T02:16:45.068Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -877,39 +876,6 @@
    "firstSeen": "2026-11-30T18:00:05+00:00",
    "inSector": true,
    "pricePerM2": 29.2
-  },
-  {
-   "id": "li-26HJBM7GVD32",
-   "source": "SeLoger / Logic-Immo",
-   "url": "https://www.seloger.com/annonce/location/ile-de-france/paris-75/paris-75000/26HJBM7GVD32",
-   "price": 2017.23,
-   "chargesIncluded": true,
-   "surface": 61.33,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12ème arrondissement",
-   "district": "Aligre-Gare de Lyon",
-   "floor": "2/5",
-   "energy": "D",
-   "title": "Appartement",
-   "description": "Contact : Géraldine BILLY BEMBARON . 06 03 79 63 4175012 _ Rue de CharentonSitué dans un cadre unique au cœur de la capitale, vous apprécierez l'environnement proche de notre immeuble.A deux minutes de la Coulée Verte, des jardins de Reuilly et des transports ligne 14 Gare de LyonUne adresse de prestige à quelques minutes de la BastilleSitué au cœur d'un quartier les plus recherché découvrez cet appartement de 61 m² qui saura vous séduire par ses volumes, Niché au 2 em d'un immeuble de bonne fa...",
-   "photo": "https://cdnihddipa.cloudimg.io/b/7/8/8/b788f7a1-15b7-40bf-b85d-1e4d53cf521d.jpg?ci_seal=76572d8679fb73b41519fde41cc55a35ea296272",
-   "photos": [
-    "https://cdnihddipa.cloudimg.io/b/7/8/8/b788f7a1-15b7-40bf-b85d-1e4d53cf521d.jpg?ci_seal=76572d8679fb73b41519fde41cc55a35ea296272"
-   ],
-   "published": "2026-11-26T02:08:00Z",
-   "updated": "2026-11-26T03:46:12.379Z",
-   "agency": "RICHARDIERE",
-   "privateOwner": false,
-   "exclusive": false,
-   "lat": 48.85327,
-   "lng": 2.37026,
-   "phone": "0173734800",
-   "addressPublished": false,
-   "firstSeen": "2026-11-26T06:30:02+00:00",
-   "inSector": false,
-   "pricePerM2": 32.9
   },
   {
    "id": "li-26LVXIQLYDYQ",
@@ -1442,7 +1408,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-12-07T01:35:21.216Z",
+   "updated": "2026-12-08T02:11:19.077Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1644,7 +1610,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-12-07T02:11:17.973Z",
+   "updated": "2026-12-08T02:11:18.79Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
