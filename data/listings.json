@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:15:28+00:00",
- "count": 46,
+ "updated": "2026-12-09T06:30:05+00:00",
+ "count": 48,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -12,10 +12,45 @@
    "94220": "Charenton-le-Pont"
   }
  },
- "errors": [
-  "PAP"
- ],
+ "errors": [],
  "listings": [
+  {
+   "id": "pap-466500135",
+   "source": "PAP (particulier)",
+   "url": "https://www.pap.fr/annonces/appartement-saint-mande-94160-r466500135",
+   "price": 2600.0,
+   "chargesIncluded": true,
+   "surface": 78.0,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "94160",
+   "city": "Saint-Mandé",
+   "district": null,
+   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 78 m² Saint-Mandé (94160) 2.600 ",
+   "description": null,
+   "photo": "https://cdn.pap.fr/photos/pap/6d/d7/6dd7fe3a5e67d170bc11c2e27572b843/6-p1.jpg",
+   "photos": [
+    "https://cdn.pap.fr/photos/pap/6d/d7/6dd7fe3a5e67d170bc11c2e27572b843/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/14/01/1401d2baac15417a83069e53eb1768c1/1-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/9c/25/9c25c26ef34c658c981ad71ba7403163/9-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/e1/02/e102bc97d2ee0f421d4d90c100792212/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/6d/b8/6db85d4da03a6e6e0a42d35acedf68ae/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0b/2d/0b2d278dd3cff1ffd50990f22807271c/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/31/02/31029a87cac09a43c4d5b3de0e4a7823/3-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/6a/50/6a50edc46f842d89cd770c7279d5f367/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/c2/95/c29582dc87f89837a118843608979399/c-p1.jpg"
+   ],
+   "photosAll": true,
+   "published": null,
+   "agency": "Particulier",
+   "privateOwner": true,
+   "phone": null,
+   "lat": 48.835856,
+   "lng": 2.419287,
+   "firstSeen": "2026-12-09T06:30:05+00:00",
+   "inSector": true,
+   "pricePerM2": 33.3
+  },
   {
    "id": "li-26AFMS8B9GAC",
    "source": "SeLoger / Logic-Immo",
@@ -45,15 +80,14 @@
     "https://cdnihddipa.cloudimg.io/5/b/b/d/5bbd2f8e-e53b-4a88-9d07-ee606a9c255b.jpg?ci_seal=42773f1cb339282dc49fa010be57a4fa376de7f0"
    ],
    "published": "2026-12-08T19:56:05.918Z",
-   "updated": "2026-12-08T20:05:10.306Z",
+   "updated": "2026-12-09T02:16:32.534Z",
    "agency": "ERA 12EME AVENUE",
    "privateOwner": false,
    "exclusive": false,
-   "lng": 2.409287880215545,
    "lat": 48.84416203027799,
-   "approxPosition": false,
-   "addressPublished": true,
+   "lng": 2.409287880215545,
    "phone": "0144753180",
+   "addressPublished": true,
    "alsoOn": [
     {
      "source": "Bien'ici",
@@ -98,7 +132,7 @@
     "https://cdnihddipa.cloudimg.io/9/7/a/b/97aba089-b727-4c08-be0b-b057865a1b82.jpg?ci_seal=8369038f11fce68f60e7727dd41df9c9268ac7cb"
    ],
    "published": "2026-12-08T11:01:00Z",
-   "updated": "2026-12-08T11:06:11.916Z",
+   "updated": "2026-12-09T01:36:15.974Z",
    "agency": "LAFORET BASTILLE",
    "privateOwner": false,
    "exclusive": true,
@@ -137,7 +171,7 @@
     "https://cdnihddipa.cloudimg.io/0/e/7/f/0e7f38f4-ba18-463b-bf52-44cc391f1c19.jpg?ci_seal=f16df85ebf55d9ea83a8ae88d111952096553296"
    ],
    "published": "2026-12-08T10:25:00Z",
-   "updated": "2026-12-08T10:31:12.499Z",
+   "updated": "2026-12-09T01:46:24.695Z",
    "agency": "OIKO GESTION",
    "privateOwner": false,
    "exclusive": false,
@@ -182,7 +216,7 @@
     "https://cdnihddipa.cloudimg.io/e/1/9/9/e19959de-015a-421d-ad4d-1472ec242750.jpg?ci_seal=aff561bcaf5fbcb80178d11d971eb2abdadc4ef5"
    ],
    "published": "2026-12-08T10:06:00Z",
-   "updated": "2026-12-08T10:25:08.853Z",
+   "updated": "2026-12-09T01:51:29.161Z",
    "agency": "LA FORET IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -199,6 +233,39 @@
    "firstSeen": "2026-12-08T18:00:03+00:00",
    "inSector": false,
    "pricePerM2": 31.6
+  },
+  {
+   "id": "pap-466401905",
+   "source": "PAP (particulier)",
+   "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r466401905",
+   "price": 2200.0,
+   "chargesIncluded": true,
+   "surface": 60.0,
+   "rooms": 3,
+   "bedrooms": 1,
+   "zip": "75012",
+   "city": "Paris 12E",
+   "district": null,
+   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 60 m² Paris 12E (75012) 2.200 ",
+   "description": null,
+   "photo": "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
+   "photos": [
+    "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a0/96/a09651094cb1ed3c94ba475aa8be5dda/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ed/61/ed6166637b3ee901df671057074bfad5/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/44/f74443c2659032ac63170734cfed0732/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/6a/07/6a07824c107990185ae2ffdac35c833a/6-p1.jpg"
+   ],
+   "photosAll": true,
+   "published": "2026-12-08T08:00:00Z",
+   "agency": "Particulier",
+   "privateOwner": true,
+   "phone": null,
+   "lat": 48.839349,
+   "lng": 2.394485,
+   "firstSeen": "2026-12-09T06:30:05+00:00",
+   "inSector": true,
+   "pricePerM2": 36.7
   },
   {
    "id": "li-262BX3ENFFMT",
@@ -682,7 +749,7 @@
    "floor": null,
    "energy": "E",
    "title": "Appartement de 63m2 à louer sur Paris 12",
-   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € libre le 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit de vous inscrir...",
+   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € disponible à partir du 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit d...",
    "photo": "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
    "photos": [
     "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
@@ -697,7 +764,7 @@
     "https://cdnihddipa.cloudimg.io/2/e/a/b/2eab32b6-fc11-42da-957f-a16c6d592a7f.jpg?ci_seal=3c502205ff256b35e6630eae3c41b6716e1dc2ba"
    ],
    "published": "2026-12-04T06:47:00Z",
-   "updated": "2026-12-08T02:16:50.071Z",
+   "updated": "2026-12-09T04:31:10.664Z",
    "agency": "LocService fr",
    "privateOwner": false,
    "exclusive": false,
@@ -808,14 +875,18 @@
    "description": "Idéalement situé avenue Daumesnil, au cœur d'un quartier recherché du 12ème arrondissement, découvrez ce superbe appartement de 68 m², entièrement rénové, meublé et équipé, au 4ème étage avec ascenseur d'un bel immeuble haussmannien parfaitement entretenu. Alliant élégance parisienne et confort contemporain, cet appartement séduit par son cachet exceptionnel : parquet, moulures, belle hauteur sous plafond et prestations modernes. Il se compose d'une élégante galerie d'entrée, d'un beau séjour l...",
    "photo": "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
    "photos": [
-    "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
-    "https://cdnihddipa.cloudimg.io/9/6/0/8/9608952b-65a3-473e-97c8-72b76d2567e1.png?ci_seal=d36a521020cf7ad2a24c63b7281dd11ac38a9b3c",
-    "https://cdnihddipa.cloudimg.io/8/9/e/e/89ee39c1-b0a2-4e93-857b-78bc4e889678.png?ci_seal=fbee7c53813690d70cae06ddb697d46a20299598",
-    "https://cdnihddipa.cloudimg.io/7/e/4/1/7e4179cc-3a61-4a69-b741-19ac75cb620b.png?ci_seal=e8151f10fb39848a2e9cabed96b06e46503fccb6",
-    "https://cdnihddipa.cloudimg.io/2/2/7/6/227674a6-e19a-4b3b-965d-d76726538987.png?ci_seal=ed22a9dd8c81ec0d9d7eb968988116c02ed881b6",
-    "https://cdnihddipa.cloudimg.io/6/a/f/e/6afe76d7-4754-4b31-a4d8-33e2c5c7e8f5.png?ci_seal=1acc927d63587c7af3a7bbe7abcf6be47e863010",
-    "https://cdnihddipa.cloudimg.io/a/b/5/3/ab53d14f-d3e5-40a7-876e-0f835a1767d6.png?ci_seal=78b37d2f120573ca46cdc345ea366a520196f005",
-    "https://cdnihddipa.cloudimg.io/f/9/9/a/f99a10f7-40c7-4f57-b6ba-eabd33053f37.png?ci_seal=fb34c0abd5c1848d860bf07537e3eb6372c1cde5"
+    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
    ],
    "published": "2026-12-02T16:47:00Z",
    "updated": "2026-12-03T02:26:23.504Z",
@@ -826,6 +897,12 @@
    "lng": 2.399473,
    "phone": "0661194453",
    "addressPublished": false,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ],
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 44.1
@@ -1040,7 +1117,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-12-08T16:41:09.428Z",
+   "updated": "2026-12-09T02:11:25.899Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -1592,7 +1669,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-12-08T02:11:19.077Z",
+   "updated": "2026-12-09T01:31:14.604Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1751,7 +1828,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-12-08T14:21:09.868Z",
+   "updated": "2026-12-09T01:46:21.749Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -1794,7 +1871,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-12-08T02:11:18.79Z",
+   "updated": "2026-12-09T02:06:13.933Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1956,7 +2033,7 @@
     "https://cdnihddipa.cloudimg.io/2/c/f/c/2cfc7f7d-d5e8-49c5-b597-6e2ea8f550ed.jpg?ci_seal=59ab861a660e03cc15610cd4efdf4cdc51ee8d78"
    ],
    "published": "2024-07-25T10:45:00Z",
-   "updated": "2026-12-08T15:56:13.747Z",
+   "updated": "2026-12-09T02:11:05.339Z",
    "agency": "AGENCE DU PARC DE REUILLY",
    "privateOwner": false,
    "exclusive": true,
