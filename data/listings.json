@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:21:18+00:00",
+ "updated": "2026-12-10T06:30:02+00:00",
  "count": 53,
  "criteria": {
   "minRooms": 3,
@@ -52,11 +52,10 @@
    "agency": "CABINET POILLOT",
    "privateOwner": false,
    "exclusive": true,
-   "lng": 2.387874738787988,
    "lat": 48.83930576294598,
-   "approxPosition": false,
-   "addressPublished": true,
+   "lng": 2.387874738787988,
    "phone": "0668539879",
+   "addressPublished": true,
    "firstSeen": "2026-12-10T01:21:18+00:00",
    "inSector": false,
    "pricePerM2": 27.1
@@ -91,7 +90,7 @@
     "https://cdnihddipa.cloudimg.io/d/f/0/b/df0bf62e-309e-48f1-b054-4db08859b8a8.jpg?ci_seal=455e9e05c5d581ffe3612e80523540bcd1d2856c"
    ],
    "published": "2026-12-09T16:36:00Z",
-   "updated": "2026-12-09T19:46:08.345Z",
+   "updated": "2026-12-10T02:21:42.901Z",
    "agency": "ICF HABITAT NOVEDIS",
    "privateOwner": false,
    "exclusive": false,
@@ -131,7 +130,7 @@
     "https://cdnihddipa.cloudimg.io/0/8/5/c/085c1ca9-190b-4f28-860e-ee6cfbda50b1.jpg?ci_seal=69acee465f3eeb771f679630bcb6eccbc3104909"
    ],
    "published": "2026-12-09T16:18:00Z",
-   "updated": "2026-12-09T16:31:10.929Z",
+   "updated": "2026-12-10T02:01:26.624Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -217,7 +216,7 @@
     "https://cdnihddipa.cloudimg.io/5/a/6/8/5a687db4-3253-4def-9bc9-ded1decdebe5.jpg?ci_seal=eee3d4d2b74b7b5cb33f8e21ba9af13301ce1bcd"
    ],
    "published": "2026-12-09T10:34:00Z",
-   "updated": "2026-12-09T10:36:10.787Z",
+   "updated": "2026-12-10T02:11:11.668Z",
    "agency": "LAFORÊT IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -262,7 +261,7 @@
     "https://cdnihddipa.cloudimg.io/f/c/1/7/fc174c18-ad16-4900-8464-0a91d97ec7d4.jpg?ci_seal=344942b4c788378a9dea2c6816f339f65dccb803"
    ],
    "published": "2026-12-09T09:35:00Z",
-   "updated": "2026-12-09T10:31:14.609Z",
+   "updated": "2026-12-10T02:11:15.89Z",
    "agency": "VINCENNES ET VOUS",
    "privateOwner": false,
    "exclusive": true,
@@ -350,8 +349,8 @@
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1233.15,
-   "lat": 48.82082507351234,
-   "lng": 2.414728320033166,
+   "lat": 48.820816073512354,
+   "lng": 2.4147773199551783,
    "approxPosition": true,
    "firstSeen": "2026-12-09T18:00:04+00:00",
    "inSector": true,
@@ -423,7 +422,7 @@
     "https://cdnihddipa.cloudimg.io/5/b/b/d/5bbd2f8e-e53b-4a88-9d07-ee606a9c255b.jpg?ci_seal=42773f1cb339282dc49fa010be57a4fa376de7f0"
    ],
    "published": "2026-12-08T19:56:05.918Z",
-   "updated": "2026-12-09T16:26:13.428Z",
+   "updated": "2026-12-10T02:01:25.279Z",
    "agency": "ERA 12EME AVENUE",
    "privateOwner": false,
    "exclusive": false,
@@ -516,7 +515,7 @@
     "https://cdnihddipa.cloudimg.io/9/7/a/b/97aba089-b727-4c08-be0b-b057865a1b82.jpg?ci_seal=8369038f11fce68f60e7727dd41df9c9268ac7cb"
    ],
    "published": "2026-12-08T11:01:00Z",
-   "updated": "2026-12-09T08:01:08.969Z",
+   "updated": "2026-12-10T01:36:14.961Z",
    "agency": "LAFORET BASTILLE",
    "privateOwner": false,
    "exclusive": true,
@@ -896,7 +895,7 @@
    "floor": null,
    "energy": "E",
    "title": "Appartement de 63m2 à louer sur Paris 12",
-   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € disponible à partir du 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit d...",
+   "description": "De particulier à particulier, appartement T3 de 63 m² à louer à Paris 12. Location de 3 pièces. Loyer charges incluses 1800 € disponible le 19/12/2026 Avantages du logement : - Baignoire - Sans vis-à-vis - Grand séjour - Proximité transport - Plus d'une salle de bain - Proximité commerce Ce propriétaire utilise LocService pour sélectionner ses futurs locataires. Pour proposer directement votre candidature pour ce logement ET toutes les locations conformes à votre recherche, il suffit de vous in...",
    "photo": "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
    "photos": [
     "https://cdnihddipa.cloudimg.io/f/b/0/e/fb0e74ea-8be9-49ac-b217-d393d6ba0765.jpg?ci_seal=dd88bc41d2dbfc67a3e2bac9a5880a175814ba9d",
@@ -911,7 +910,7 @@
     "https://cdnihddipa.cloudimg.io/2/e/a/b/2eab32b6-fc11-42da-957f-a16c6d592a7f.jpg?ci_seal=3c502205ff256b35e6630eae3c41b6716e1dc2ba"
    ],
    "published": "2026-12-04T06:47:00Z",
-   "updated": "2026-12-09T16:16:11.969Z",
+   "updated": "2026-12-10T04:06:09.792Z",
    "agency": "LocService fr",
    "privateOwner": false,
    "exclusive": false,
@@ -1269,7 +1268,7 @@
     "https://file.bienici.com/photo/hektor-sia-immo-2448_sia-immo.staticlbi.com_original_images_biens_1_3914d42214739d3d4d0fb402b555c48c_photo_042fd1b3f20d5c44273aa510cb64dc44.png"
    ],
    "published": "2026-11-30T12:52:00Z",
-   "updated": "2026-12-09T17:26:09.441Z",
+   "updated": "2026-12-10T02:21:27.325Z",
    "agency": "SIA IMMOBILIER",
    "privateOwner": false,
    "exclusive": true,
@@ -1358,7 +1357,7 @@
     "https://cdnihddipa.cloudimg.io/5/a/0/f/5a0fc36e-2a49-4c85-aeac-1f0a69d2b787.jpg?ci_seal=bac115ac7c7fb9cc11490a1d7624ecc4850e695e"
    ],
    "published": "2026-11-25T12:18:00Z",
-   "updated": "2026-11-26T01:51:24.722Z",
+   "updated": "2026-12-10T02:21:25.675Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1772,7 +1771,7 @@
     "https://cdnihddipa.cloudimg.io/c/4/3/b/c43be73a-17ad-4dc5-8f86-24d50b6fe30a.jpg?ci_seal=ba2ab4a360e6a701bd70187a99622764bab5fe96"
    ],
    "published": "2026-11-16T08:16:00Z",
-   "updated": "2026-12-10T00:46:18.514Z",
+   "updated": "2026-12-10T02:06:14.141Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
@@ -1814,7 +1813,7 @@
     "https://cdnihddipa.cloudimg.io/f/e/3/4/fe3456f5-4644-4c71-bcdd-3bc6ef15bbb1.jpg?ci_seal=287ddb98e73b0dcae7577db70a449bdcdebfe41b"
    ],
    "published": "2026-11-13T14:38:00Z",
-   "updated": "2026-12-09T09:36:11.141Z",
+   "updated": "2026-12-10T01:36:22.386Z",
    "agency": "ERA BIZOT DAUMESNIL",
    "privateOwner": false,
    "exclusive": true,
@@ -2012,7 +2011,7 @@
     "https://cdnihddipa.cloudimg.io/0/6/a/1/06a1998c-b26e-4431-bb40-afe7f0a99582.jpg?ci_seal=e46eebb6fd3f12656167a90cd318b7e29bd2c4f0"
    ],
    "published": "2026-10-22T10:51:00Z",
-   "updated": "2026-12-09T16:21:16.655Z",
+   "updated": "2026-12-10T01:46:16.749Z",
    "agency": "Arik Property",
    "privateOwner": false,
    "exclusive": false,
@@ -2055,7 +2054,7 @@
     "https://cdnihddipa.cloudimg.io/f/5/f/b/f5fb3193-5d6d-424f-9cd1-34d536ff5b69.jpg?ci_seal=1962568413e5a34110e9147052736d2440e7613e"
    ],
    "published": "2026-09-25T09:54:00Z",
-   "updated": "2026-12-10T00:41:10.003Z",
+   "updated": "2026-12-10T02:06:09.192Z",
    "agency": "LYNX D'OR IMMOBILIER",
    "privateOwner": false,
    "exclusive": false,
