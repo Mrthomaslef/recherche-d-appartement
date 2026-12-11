@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T06:30:05+00:00",
- "count": 55,
+ "updated": "2026-12-11T18:00:03+00:00",
+ "count": 57,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,15 +13,14 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
   {
    "id": "bi-gedeon-29341207",
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/gedeon-29341207",
-   "price": 1940,
+   "price": 1930,
    "chargesIncluded": true,
    "charges": null,
    "surface": 65,
@@ -62,8 +61,8 @@
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
    ],
-   "published": "2026-12-10T14:15:38.344Z",
-   "updated": "2026-12-10T14:15:38.344Z",
+   "published": "2026-12-11T15:34:52.270Z",
+   "updated": "2026-12-11T15:34:52.270Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -73,7 +72,89 @@
    "firstSeen": "2026-11-15T17:15:38+00:00",
    "priceDrop": 10,
    "inSector": true,
-   "pricePerM2": 29.8
+   "pricePerM2": 29.7
+  },
+  {
+   "id": "bi-ag756444-566444414",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag756444-566444414",
+   "price": 2200,
+   "chargesIncluded": true,
+   "charges": null,
+   "surface": 62,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "94300",
+   "city": "Vincennes",
+   "district": "Centre Nord",
+   "floor": "3",
+   "elevator": null,
+   "furnished": false,
+   "energy": "E",
+   "title": "Appartement 4 pièces",
+   "description": "RARE - AVENUE DU CHATEAU - 4 MIN À PIED RER A & MÉTRO 1 - NON MEUBLÉ - DUPLEX - L'Immobilier sur Mesure vous propose ce bel appartement en duplex non-meublé de 3 pièces d'une surface de 62m2 (surface pondérée, 54m2 carrez et 71m2 au sol) au 3ème étage sans ascenseur d'une résidence sécurisée situé dans le centre ville de Vincennes.\nIl se compose d'une agréable pièce de vie avec cuisine ouverte, deux chambres, ainsi qu'une salle d'eau avec WC.\nLe chauffage et l' eau chaude sont individuels électriques.\n\nCharges (inclus dans le loyer) : 100€",
+   "photo": "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_1.jpg_INSOON_EB_5512801818_20261211110221",
+   "photos": [
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_1.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_2.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_3.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_4.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_5.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_6.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_7.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_8.jpg_INSOON_EB_5512801818_20261211110221",
+    "https://file.bienici.com/photo/ag756444-566444414_photos.ubiflow.net_756444_566444414_photos_9.jpg_INSOON_EB_5512801818_20261211110221"
+   ],
+   "published": "2026-12-11T10:46:29.989Z",
+   "updated": "2026-12-11T10:46:29.989Z",
+   "agency": null,
+   "privateOwner": false,
+   "agencyFee": null,
+   "lat": 48.84596848020217,
+   "lng": 2.4363168274699296,
+   "approxPosition": true,
+   "firstSeen": "2026-12-11T18:00:03+00:00",
+   "inSector": true,
+   "pricePerM2": 35.5
+  },
+  {
+   "id": "pap-466500862",
+   "source": "PAP (particulier)",
+   "url": "https://www.pap.fr/annonces/appartement-saint-mande-94160-r466500862",
+   "price": 1950.0,
+   "chargesIncluded": true,
+   "surface": 63.0,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "94160",
+   "city": "Saint-Mandé",
+   "district": null,
+   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 63 m² Saint-Mandé (94160) 1.950 ",
+   "description": null,
+   "photo": "https://cdn.pap.fr/photos/pap/53/cb/53cb9c03687e5b20109adac883937f77/5-p1.jpg",
+   "photos": [
+    "https://cdn.pap.fr/photos/pap/53/cb/53cb9c03687e5b20109adac883937f77/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/da/d3/dad3e9e8dc0794ae4d11ce8e6e1d2615/d-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/68/67/6867f80236b8433f0f67a7863785b58c/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/b0/b7/b0b7d2eac0649718b7fd12cd9ad3b525/b-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/24/33/2433d4a0005083d71853fd35e0329d10/2-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/e6/e6/e6e6cfbcf6f3d90781abca3cf0f1913f/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/41/ad/41adffb7d65860a6791820da3b49527f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/81/39/81392609f8be84fd52970f6f99ed3f65/8-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/23/a7/23a72b87f61ab26b98dbabeb8dc570e4/2-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d9/81/d9813441cc95ea6c139551256fb77325/d-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/e8/2b/e82b1b15f6e6c3a26a892a3e9b6afbef/e-p1.jpg"
+   ],
+   "photosAll": true,
+   "published": "2026-12-11T08:00:00Z",
+   "agency": "Particulier",
+   "privateOwner": true,
+   "phone": null,
+   "lat": 48.838521,
+   "lng": 2.417488,
+   "firstSeen": "2026-12-11T18:00:03+00:00",
+   "inSector": true,
+   "pricePerM2": 31.0
   },
   {
    "id": "bi-apimo-85061554",
@@ -1121,14 +1202,18 @@
    "description": "Idéalement situé avenue Daumesnil, au cœur d'un quartier recherché du 12ème arrondissement, découvrez ce superbe appartement de 68 m², entièrement rénové, meublé et équipé, au 4ème étage avec ascenseur d'un bel immeuble haussmannien parfaitement entretenu. Alliant élégance parisienne et confort contemporain, cet appartement séduit par son cachet exceptionnel : parquet, moulures, belle hauteur sous plafond et prestations modernes. Il se compose d'une élégante galerie d'entrée, d'un beau séjour l...",
    "photo": "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
    "photos": [
-    "https://cdnihddipa.cloudimg.io/3/b/1/e/3b1e9a1d-f294-4343-8e11-1906d5f52d58.png?ci_seal=66b611c269ca2fabfbe82281e99c3080461c2077",
-    "https://cdnihddipa.cloudimg.io/9/6/0/8/9608952b-65a3-473e-97c8-72b76d2567e1.png?ci_seal=d36a521020cf7ad2a24c63b7281dd11ac38a9b3c",
-    "https://cdnihddipa.cloudimg.io/8/9/e/e/89ee39c1-b0a2-4e93-857b-78bc4e889678.png?ci_seal=fbee7c53813690d70cae06ddb697d46a20299598",
-    "https://cdnihddipa.cloudimg.io/7/e/4/1/7e4179cc-3a61-4a69-b741-19ac75cb620b.png?ci_seal=e8151f10fb39848a2e9cabed96b06e46503fccb6",
-    "https://cdnihddipa.cloudimg.io/2/2/7/6/227674a6-e19a-4b3b-965d-d76726538987.png?ci_seal=ed22a9dd8c81ec0d9d7eb968988116c02ed881b6",
-    "https://cdnihddipa.cloudimg.io/6/a/f/e/6afe76d7-4754-4b31-a4d8-33e2c5c7e8f5.png?ci_seal=1acc927d63587c7af3a7bbe7abcf6be47e863010",
-    "https://cdnihddipa.cloudimg.io/a/b/5/3/ab53d14f-d3e5-40a7-876e-0f835a1767d6.png?ci_seal=78b37d2f120573ca46cdc345ea366a520196f005",
-    "https://cdnihddipa.cloudimg.io/f/9/9/a/f99a10f7-40c7-4f57-b6ba-eabd33053f37.png?ci_seal=fb34c0abd5c1848d860bf07537e3eb6372c1cde5"
+    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
    ],
    "published": "2026-12-02T16:47:00Z",
    "updated": "2026-12-03T02:26:23.504Z",
@@ -1141,7 +1226,13 @@
    "addressPublished": false,
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
-   "pricePerM2": 44.1
+   "pricePerM2": 44.1,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ]
   },
   {
    "id": "li-26J9DZLPU74G",
