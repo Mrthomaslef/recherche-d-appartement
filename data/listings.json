@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T18:00:03+00:00",
- "count": 57,
+ "updated": "2026-12-12T03:59:36+00:00",
+ "count": 58,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,7 +13,8 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
   {
@@ -1226,13 +1227,7 @@
    "addressPublished": false,
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
-   "pricePerM2": 44.1,
-   "alsoOn": [
-    {
-     "source": "PAP (particulier)",
-     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
-    }
-   ]
+   "pricePerM2": 44.1
   },
   {
    "id": "li-26J9DZLPU74G",
@@ -1322,13 +1317,56 @@
    "addressPublished": null,
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": false,
-   "pricePerM2": 34.0,
-   "alsoOn": [
-    {
-     "source": "Bien'ici",
-     "url": "https://www.bienici.com/annonce/ag757532-564183617"
-    }
-   ]
+   "pricePerM2": 34.0
+  },
+  {
+   "id": "bi-ag757532-564183617",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/ag757532-564183617",
+   "price": 3200,
+   "chargesIncluded": true,
+   "charges": 122,
+   "surface": 94,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12e",
+   "district": "Nation - Picpus",
+   "floor": "2",
+   "elevator": true,
+   "furnished": true,
+   "energy": "C",
+   "title": "3 pièces",
+   "description": "REF. 10124 Appartement meublé à Paris d'environ 100m2, situé rue Claude Tillier dans le 12ème arrondissement de Paris - quartier Nation, dans un immeuble  parisien de standing, au 2ème étage sans ascenseur. Cet appartement comporte 1 salon, 2 chambres, 1 cuisine américaine, 2 salles de douche, WC séparés.  Le chauffage dans cet appartement est individuel au gaz.",
+   "photo": "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_1.jpg_INSOON_EB_5512801818_20261201180700",
+   "photos": [
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_1.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_2.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_3.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_4.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_5.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_6.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_7.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_8.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_9.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_10.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_11.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_12.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_13.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_14.jpg_INSOON_EB_5512801818_20261201180700",
+    "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_15.jpg_INSOON_EB_5512801818_20261201180700"
+   ],
+   "published": "2026-12-01T17:39:27.795Z",
+   "updated": "2026-12-11T18:00:41.254Z",
+   "agency": null,
+   "privateOwner": false,
+   "agencyFee": 1139,
+   "lat": 48.84848619809907,
+   "lng": 2.3890185808347204,
+   "approxPosition": true,
+   "firstSeen": "2026-12-12T03:59:36+00:00",
+   "inSector": false,
+   "pricePerM2": 34.0
   },
   {
    "id": "li-26DI8KKQR2JW",
