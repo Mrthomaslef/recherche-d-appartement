@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:37:49+00:00",
+ "updated": "2026-12-13T06:30:06+00:00",
  "count": 58,
  "criteria": {
   "minRooms": 3,
@@ -13,8 +13,7 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
   {
@@ -279,8 +278,8 @@
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1233.15,
-   "lat": 48.820816073512354,
-   "lng": 2.4147773199551783,
+   "lat": 48.82082507351234,
+   "lng": 2.414728320033166,
    "approxPosition": true,
    "firstSeen": "2026-12-09T18:00:04+00:00",
    "inSector": true,
@@ -1227,7 +1226,13 @@
    "addressPublished": false,
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
-   "pricePerM2": 44.1
+   "pricePerM2": 44.1,
+   "alsoOn": [
+    {
+     "source": "PAP (particulier)",
+     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
+    }
+   ]
   },
   {
    "id": "li-26J9DZLPU74G",
