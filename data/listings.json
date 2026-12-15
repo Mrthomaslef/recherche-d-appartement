@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T08:23:27+00:00",
- "count": 58,
+ "updated": "2026-12-15T18:00:02+00:00",
+ "count": 60,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,10 +13,42 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
+  {
+   "id": "pap-466401905",
+   "source": "PAP (particulier)",
+   "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r466401905",
+   "price": 2200.0,
+   "chargesIncluded": true,
+   "surface": 60.0,
+   "rooms": 3,
+   "bedrooms": 1,
+   "zip": "75012",
+   "city": "Paris 12E",
+   "district": null,
+   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 60 m² Paris 12E (75012) 2.200 ",
+   "description": null,
+   "photo": "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
+   "photos": [
+    "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a0/96/a09651094cb1ed3c94ba475aa8be5dda/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ed/61/ed6166637b3ee901df671057074bfad5/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/44/f74443c2659032ac63170734cfed0732/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/6a/07/6a07824c107990185ae2ffdac35c833a/6-p1.jpg"
+   ],
+   "photosAll": true,
+   "published": null,
+   "agency": "Particulier",
+   "privateOwner": true,
+   "phone": null,
+   "lat": 48.839349,
+   "lng": 2.394485,
+   "firstSeen": "2026-12-15T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 36.7
+  },
   {
    "id": "bi-gedeon-29341207",
    "source": "Bien'ici",
@@ -103,12 +135,12 @@
     "https://file.bienici.com/photo/ag910611-567044198_photos.ubiflow.net_910611_567044198_photos_5.jpg_INSOON_EB_5512801818_20261214105134"
    ],
    "published": "2026-12-14T11:09:23.552Z",
-   "updated": "2026-12-14T11:09:23.552Z",
+   "updated": "2026-12-15T17:32:21.576Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 846.96,
-   "lat": 48.83345824078413,
-   "lng": 2.399207219952493,
+   "lat": 48.835804240784114,
+   "lng": 2.394935200621976,
    "approxPosition": true,
    "firstSeen": "2026-12-14T18:00:04+00:00",
    "inSector": true,
@@ -1051,6 +1083,46 @@
    "firstSeen": "2026-12-04T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 28.4
+  },
+  {
+   "id": "pap-465900493",
+   "source": "PAP (particulier)",
+   "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493",
+   "price": 2650.0,
+   "chargesIncluded": true,
+   "surface": 68.0,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12E",
+   "district": null,
+   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 68 m² Paris 12E (75012) 2.650 ",
+   "description": null,
+   "photo": "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+   "photos": [
+    "https://cdn.pap.fr/photos/pap/7f/6f/7f6fdc373ea83c6cd6e5bc40d51fe743/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/4e/04/4e049f4f30462336e84399f4b519543f/4-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/0d/6a/0d6aa41e78d2a9331dfba29aaa010c6e/0-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a3/16/a3164813a82f9304a11966b54507037b/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/72/f772cc93cb58ca876deabbf01cf56d1e/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ea/1c/ea1cd29ac4bcc1076e6617ddc231fb31/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a5/1b/a51b7bdeb33c3747b5e8b2df0498e846/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/5e/c3/5ec3172e410b254b47833f0fb49451a7/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/78/7e/787e808528cb7d3f73ecfa592b1f030d/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/54/59/5459aed76ce84ca82211e36b1d00884a/5-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/72/c4/72c4cde2461ff85d200bea47aeed4f07/7-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/d1/95/d1950554314fca45aedf24c5b66179cc/d-p1.jpg"
+   ],
+   "photosAll": true,
+   "published": "2026-12-04T08:00:00Z",
+   "agency": "Particulier",
+   "privateOwner": true,
+   "phone": null,
+   "lat": 48.837932,
+   "lng": 2.399473,
+   "firstSeen": "2026-12-15T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 39.0
   },
   {
    "id": "li-26WJBEKVV2XH",
