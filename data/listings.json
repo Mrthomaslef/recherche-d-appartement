@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:30:03+00:00",
+ "updated": "2026-12-15T08:23:27+00:00",
  "count": 58,
  "criteria": {
   "minRooms": 3,
@@ -13,14 +13,15 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
   {
    "id": "bi-gedeon-29341207",
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/gedeon-29341207",
-   "price": 1960,
+   "price": 1910,
    "chargesIncluded": true,
    "charges": null,
    "surface": 65,
@@ -61,8 +62,8 @@
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
    ],
-   "published": "2026-12-14T13:14:45.344Z",
-   "updated": "2026-12-14T13:14:45.344Z",
+   "published": "2026-12-15T07:39:45.909Z",
+   "updated": "2026-12-15T07:39:45.909Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -70,9 +71,9 @@
    "lng": 2.409064570025482,
    "approxPosition": true,
    "firstSeen": "2026-11-15T17:15:38+00:00",
-   "priceDrop": 10,
+   "priceDrop": 50,
    "inSector": true,
-   "pricePerM2": 30.2
+   "pricePerM2": 29.4
   },
   {
    "id": "bi-ag910611-567044198",
@@ -1231,13 +1232,7 @@
    "addressPublished": false,
    "firstSeen": "2026-12-02T18:00:04+00:00",
    "inSector": true,
-   "pricePerM2": 44.1,
-   "alsoOn": [
-    {
-     "source": "PAP (particulier)",
-     "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r465900493"
-    }
-   ]
+   "pricePerM2": 44.1
   },
   {
    "id": "li-26J9DZLPU74G",
