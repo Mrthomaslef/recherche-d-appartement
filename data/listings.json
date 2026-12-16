@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:00:02+00:00",
+ "updated": "2026-12-16T04:58:01+00:00",
  "count": 60,
  "criteria": {
   "minRooms": 3,
@@ -13,47 +13,15 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
-  {
-   "id": "pap-466401905",
-   "source": "PAP (particulier)",
-   "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r466401905",
-   "price": 2200.0,
-   "chargesIncluded": true,
-   "surface": 60.0,
-   "rooms": 3,
-   "bedrooms": 1,
-   "zip": "75012",
-   "city": "Paris 12E",
-   "district": null,
-   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 60 m² Paris 12E (75012) 2.200 ",
-   "description": null,
-   "photo": "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
-   "photos": [
-    "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/a0/96/a09651094cb1ed3c94ba475aa8be5dda/a-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/ed/61/ed6166637b3ee901df671057074bfad5/e-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/f7/44/f74443c2659032ac63170734cfed0732/f-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/6a/07/6a07824c107990185ae2ffdac35c833a/6-p1.jpg"
-   ],
-   "photosAll": true,
-   "published": null,
-   "agency": "Particulier",
-   "privateOwner": true,
-   "phone": null,
-   "lat": 48.839349,
-   "lng": 2.394485,
-   "firstSeen": "2026-12-15T18:00:02+00:00",
-   "inSector": true,
-   "pricePerM2": 36.7
-  },
   {
    "id": "bi-gedeon-29341207",
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/gedeon-29341207",
-   "price": 1910,
+   "price": 1920,
    "chargesIncluded": true,
    "charges": null,
    "surface": 65,
@@ -94,8 +62,8 @@
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
    ],
-   "published": "2026-12-15T07:39:45.909Z",
-   "updated": "2026-12-15T07:39:45.909Z",
+   "published": "2026-12-15T19:20:30.316Z",
+   "updated": "2026-12-15T19:20:30.316Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -105,7 +73,40 @@
    "firstSeen": "2026-11-15T17:15:38+00:00",
    "priceDrop": 50,
    "inSector": true,
-   "pricePerM2": 29.4
+   "pricePerM2": 29.5
+  },
+  {
+   "id": "pap-466401905",
+   "source": "PAP (particulier)",
+   "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r466401905",
+   "price": 2200.0,
+   "chargesIncluded": true,
+   "surface": 60.0,
+   "rooms": 3,
+   "bedrooms": 1,
+   "zip": "75012",
+   "city": "Paris 12E",
+   "district": null,
+   "title": "class=\"item-title-container\"> Location meublée appartement 3 pièces 60 m² Paris 12E (75012) 2.200 ",
+   "description": null,
+   "photo": "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
+   "photos": [
+    "https://cdn.pap.fr/photos/pap/65/fb/65fb6f2b227ed1e3e661eaaf4b081517/6-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/a0/96/a09651094cb1ed3c94ba475aa8be5dda/a-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/ed/61/ed6166637b3ee901df671057074bfad5/e-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/f7/44/f74443c2659032ac63170734cfed0732/f-p1.jpg",
+    "https://cdn.pap.fr/photos/pap/6a/07/6a07824c107990185ae2ffdac35c833a/6-p1.jpg"
+   ],
+   "photosAll": true,
+   "published": null,
+   "agency": "Particulier",
+   "privateOwner": true,
+   "phone": null,
+   "lat": 48.839349,
+   "lng": 2.394485,
+   "firstSeen": "2026-12-15T18:00:02+00:00",
+   "inSector": true,
+   "pricePerM2": 36.7
   },
   {
    "id": "bi-ag910611-567044198",
