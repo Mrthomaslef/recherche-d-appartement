@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:30:05+00:00",
+ "updated": "2026-12-18T16:39:04+00:00",
  "count": 60,
  "criteria": {
   "minRooms": 3,
@@ -13,7 +13,8 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
   {
@@ -61,8 +62,8 @@
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_6670333f2636d",
     "https://file.bienici.com/photo/gedeon-29341207_media.studio-net.fr_biens_29341207_69d8e3c5ec612"
    ],
-   "published": "2026-12-17T15:56:05.599Z",
-   "updated": "2026-12-17T15:56:05.599Z",
+   "published": "2026-12-18T15:56:02.979Z",
+   "updated": "2026-12-18T15:56:02.979Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -268,8 +269,8 @@
    "agency": null,
    "privateOwner": false,
    "agencyFee": 846.96,
-   "lat": 48.83345824078413,
-   "lng": 2.399207219952493,
+   "lat": 48.835804240784114,
+   "lng": 2.394935200621976,
    "approxPosition": true,
    "firstSeen": "2026-12-14T18:00:04+00:00",
    "inSector": true,
