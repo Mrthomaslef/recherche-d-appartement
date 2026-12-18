@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T16:39:04+00:00",
- "count": 60,
+ "updated": "2026-12-18T18:00:04+00:00",
+ "count": 59,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,8 +13,7 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
   {
@@ -275,46 +274,6 @@
    "firstSeen": "2026-12-14T18:00:04+00:00",
    "inSector": true,
    "pricePerM2": 31.4
-  },
-  {
-   "id": "pap-466501681",
-   "source": "PAP (particulier)",
-   "url": "https://www.pap.fr/annonces/appartement-paris-12e-75012-r466501681",
-   "price": 1962.0,
-   "chargesIncluded": true,
-   "surface": 62.0,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12E",
-   "district": null,
-   "title": "class=\"item-title-container\"> Location appartement 3 pièces 62 m² Paris 12E (75012) 1.962 ",
-   "description": null,
-   "photo": "https://cdn.pap.fr/photos/pap/bc/94/bc942d524052f8ed2955b4d4ab5de843/b-p1.jpg",
-   "photos": [
-    "https://cdn.pap.fr/photos/pap/bc/94/bc942d524052f8ed2955b4d4ab5de843/b-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/21/48/2148edbe9499685e0f8a3bd047e2ad6b/2-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/1c/dc/1cdc2adbbea366f1e557f40609aa3a12/1-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/ea/b1/eab1a9ae055dadae2ef62c347cc0a89b/e-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/b4/74/b47407471b9a96796470e6855d9696d7/b-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/66/bf/66bf2849a6c1d204f50c4a24221398e8/6-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/2f/6b/2f6bba0f05cbb160caad71e728327aec/2-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/09/c7/09c7299b109219dd78360af6c41439cc/0-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/97/2d/972dc8be107907a561220bde48d9cc2a/9-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/48/35/48353ed8b408a5cbba930ffaa350ec56/4-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/8b/fb/8bfb656df991bdd9fc8971e14f4d171f/8-p1.jpg",
-    "https://cdn.pap.fr/photos/pap/f2/e5/f2e548f9d51464dfb669919fe36ddb01/f-p1.jpg"
-   ],
-   "photosAll": true,
-   "published": "2026-12-14T08:00:00Z",
-   "agency": "Particulier",
-   "privateOwner": true,
-   "phone": null,
-   "lat": 48.847589,
-   "lng": 2.386733,
-   "firstSeen": "2026-12-14T18:00:04+00:00",
-   "inSector": false,
-   "pricePerM2": 31.6
   },
   {
    "id": "bi-ag756444-566444414",
