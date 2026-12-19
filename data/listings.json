@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T06:30:01+00:00",
- "count": 59,
+ "updated": "2026-12-19T15:43:44+00:00",
+ "count": 60,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,9 +13,50 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
+  {
+   "id": "bi-laforet-immo-facile-53076264",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53076264",
+   "price": 1970.41,
+   "chargesIncluded": true,
+   "charges": 95,
+   "surface": 56.15,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12e",
+   "district": "Nation - Picpus",
+   "floor": "1/8",
+   "elevator": null,
+   "furnished": true,
+   "energy": "F",
+   "title": "Appartement Paris 3 pièce(s) 56.15 m2",
+   "description": "APPARTEMENT LOUÉ MEUBLÉ ? DISPONIBLE IMMÉDIATEMENT<br>Votre agence Laforêt Nation Paris 12 vous propose à la location un très bel appartement de 3 pièces, situé passage du Génie.<br>L'appartement se compose d'une entrée donnant sur un agréable séjour avec salon et salle à manger, ouvert sur une cuisine équipée, de deux chambres ainsi que d'une grande salle d'eau avec douche.<br>Chauffage et eau chaude individuels électriques.<br>",
+   "photo": "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264a.jpg_DATEMAJ_19_12_2026-12_04_01",
+   "photos": [
+    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264a.jpg_DATEMAJ_19_12_2026-12_04_01",
+    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264b.jpg_DATEMAJ_19_12_2026-12_04_01",
+    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264c.jpg_DATEMAJ_19_12_2026-12_04_01",
+    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264d.jpg_DATEMAJ_19_12_2026-12_04_01",
+    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264e.jpg_DATEMAJ_19_12_2026-12_04_01",
+    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264f.jpg_DATEMAJ_19_12_2026-12_21_30"
+   ],
+   "published": "2026-12-19T12:44:49.534Z",
+   "updated": "2026-12-19T12:44:49.534Z",
+   "agency": null,
+   "privateOwner": false,
+   "agencyFee": 849.54,
+   "lat": 48.848543383899134,
+   "lng": 2.388705084802283,
+   "approxPosition": true,
+   "firstSeen": "2026-12-19T15:43:44+00:00",
+   "inSector": false,
+   "pricePerM2": 35.1
+  },
   {
    "id": "bi-gedeon-29341207",
    "source": "Bien'ici",
@@ -108,12 +149,12 @@
     "https://file.bienici.com/photo/guy-hoquet-18-GT0862-1929_d2m2j20yzublln.cloudfront.net_833_1113265_71af83a8-a77a-544f-903d-4ffe9408fe04.jpg"
    ],
    "published": "2026-12-16T15:49:15.540Z",
-   "updated": "2026-12-16T15:49:15.540Z",
+   "updated": "2026-12-19T14:11:08.173Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1233.15,
-   "lat": 48.82084963639152,
-   "lng": 2.41332484337288,
+   "lat": 48.821051636391545,
+   "lng": 2.4138908417480858,
    "approxPosition": true,
    "firstSeen": "2026-12-16T18:00:05+00:00",
    "inSector": true,
@@ -264,12 +305,12 @@
     "https://file.bienici.com/photo/ag910611-567044198_photos.ubiflow.net_910611_567044198_photos_5.jpg_INSOON_EB_5512801818_20261214105134"
    ],
    "published": "2026-12-14T11:09:23.552Z",
-   "updated": "2026-12-17T14:51:04.493Z",
+   "updated": "2026-12-19T11:02:33.222Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 846.96,
-   "lat": 48.835804240784114,
-   "lng": 2.394935200621976,
+   "lat": 48.83345824078413,
+   "lng": 2.399207219952493,
    "approxPosition": true,
    "firstSeen": "2026-12-14T18:00:04+00:00",
    "inSector": true,
@@ -730,13 +771,7 @@
    "addressPublished": true,
    "firstSeen": "2026-12-08T22:15:28+00:00",
    "inSector": true,
-   "pricePerM2": 32.0,
-   "alsoOn": [
-    {
-     "source": "Bien'ici",
-     "url": "https://www.bienici.com/annonce/era-2-61818951"
-    }
-   ]
+   "pricePerM2": 32.0
   },
   {
    "id": "li-26GW6JD7ZUWZ",
