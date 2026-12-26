@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, noarchive" />
+  <meta name="theme-color" content="#FCF8F2" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Appart" />
+  <title>Appart</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-180.png" />
+  <style>
+    body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; background: #FCF8F2; color: #281E1A; font: 16px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; }
+    main { width: min(340px, 100vw - 48px); text-align: center; }
+    img { width: 76px; height: 76px; border-radius: 18px; }
+    h1 { font-size: 1.35rem; margin: 14px 0 6px; }
+    p { margin: 0 0 18px; color: #6b5d52; }
+    input, button { box-sizing: border-box; width: 100%; font: inherit; padding: 13px 14px; border-radius: 12px; border: 1px solid #cdbfa8; }
+    input { background: #fff; color: inherit; }
+    button { background: #0f766e; border-color: #0f766e; color: #fff; font-weight: 700; margin-top: 10px; }
+    button:disabled { opacity: .6; }
+    #m { min-height: 1.5em; margin-top: 12px; color: #9f1239; }
+    .auto form, .auto p { visibility: hidden; }
+  </style>
+</head>
+<body class="auto">
+  <main>
+    <img src="assets/icon.svg" alt="" />
+    <h1>Appart</h1>
+    <p>Même mot de passe que l'Agenda Famille, une seule fois sur ce téléphone.</p>
+    <form id="f">
+      <input name="username" autocomplete="username" value="voyages-coffre" hidden readonly />
+      <input id="p" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Mot de passe" aria-label="Mot de passe" />
+      <button id="b">Ouvrir</button>
+    </form>
+    <div id="m" role="status"></div>
+  </main>
+  <script>
+  (function () {
+    "use strict";
+    var COMMUNE = "voyages_vault_key_v1", AGENDA = "agenda_famille_vault_key_v2", S = crypto.subtle;
+    var m = document.getElementById("m"), p = document.getElementById("p"), b = document.getElementById("b");
+    function oct(s) { s = atob(s.replace(/-/g, "+").replace(/_/g, "/")); var a = new Uint8Array(s.length); for (var i = 0; i < s.length; i++) a[i] = s.charCodeAt(i); return a; }
+    async function page(brute) {
+      var r; try { r = await fetch("app.enc.bin?v=86d3a6b42e75"); } catch (_) { throw new Error("reseau"); }
+      if (!r.ok) throw new Error("reseau");
+      var a = new Uint8Array(await r.arrayBuffer()), k = await S.importKey("raw", brute, "AES-GCM", false, ["decrypt"]);
+      var z = await S.decrypt({ name: "AES-GCM", iv: a.slice(0, 12) }, k, a.slice(12));
+      return new Response(new Response(z).body.pipeThrough(new DecompressionStream("gzip"))).text();
+    }
+    function affiche(t) { document.open(); document.write(t); document.close(); }
+    function garde(brute) { try { localStorage.setItem(COMMUNE, btoa(String.fromCharCode.apply(null, brute))); } catch (_) {} }
+    function demande(t) { document.body.className = ""; b.disabled = false; m.textContent = t || ""; }
+    document.getElementById("f").addEventListener("submit", async function (e) {
+      e.preventDefault(); if (!p.value) return;
+      b.disabled = true; m.textContent = "Ouverture…";
+      try {
+        var base = await S.importKey("raw", new TextEncoder().encode(p.value), "PBKDF2", false, ["deriveBits"]);
+        var brute = new Uint8Array(await S.deriveBits({ name: "PBKDF2", salt: oct("aZ8Oiv0y/9WGeM9dk+PDkA=="), iterations: 600000, hash: "SHA-256" }, base, 256));
+        var t = await page(brute); garde(brute); affiche(t);
+      } catch (z) { demande(z.message === "reseau" ? "Connexion impossible : réessaie." : "Mot de passe incorrect."); }
+    });
+    (async function () {
+      if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
+      var lien = location.hash.match(/cle=([A-Za-z0-9_-]+)/), essais = [lien && lien[1]];
+      if (lien) history.replaceState(null, "", location.pathname + location.search);
+      try { essais.push(localStorage.getItem(COMMUNE), localStorage.getItem(AGENDA)); } catch (_) {}
+      for (var s of essais) {
+        if (!s) continue;
+        try { var brute = oct(s), t = await page(brute); garde(brute); return affiche(t); }
+        catch (z) { if (z.message === "reseau") return demande("Connexion impossible : tire la page pour réessayer."); }
+      }
+      demande();
+    })();
+  })();
+  </script>
+</body>
+</html>
