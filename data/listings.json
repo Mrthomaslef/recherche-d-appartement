@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T08:07:13+00:00",
- "count": 58,
+ "updated": "2026-12-26T16:41:59+00:00",
+ "count": 59,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,9 +13,53 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
+  {
+   "id": "bi-immo-facile-61852485",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/immo-facile-61852485",
+   "price": 2350,
+   "chargesIncluded": true,
+   "charges": 250,
+   "surface": 76,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12e",
+   "district": "Bel-Air - Sud",
+   "floor": "6/13",
+   "elevator": true,
+   "furnished": false,
+   "energy": "D",
+   "title": "DAUMESNIL - PARIS 12",
+   "description": "L'agence FREDeLION Daumesnil vous propose à la location non meublé ce beau 3 pièces situé à deux pas de la place Daumesnil, dans un immeuble de standing, sécurisé par un sas d'entrée et la présence d'une gardienne.<br>En montant au 6eme étage par l'ascenseur, vous accéderez à un appartement baigné de soleil et disposant d'une magnifique vue sur la place Félix Eboué.<br>La visite commence avec un beau séjour, exposé plein sud, donnant accès à une terrasse et attenant à une cuisine séparée, aménagée et équipée (four, plaques de cuisson, multiples rangements).<br>En continuant la découverte de l'",
+   "photo": "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485a.jpg_DATEMAJ_08_12_2026-11_34_37",
+   "photos": [
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485a.jpg_DATEMAJ_08_12_2026-11_34_37",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485b.jpg_DATEMAJ_08_12_2026-11_34_37",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485c.jpg_DATEMAJ_08_12_2026-11_34_38",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485d.jpg_DATEMAJ_08_12_2026-11_34_38",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485e.jpg_DATEMAJ_08_12_2026-11_34_38",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485f.jpg_DATEMAJ_08_12_2026-11_34_39",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485g.jpg_DATEMAJ_08_12_2026-11_34_39",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485h.jpg_DATEMAJ_08_12_2026-11_34_40",
+    "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485i.jpg_DATEMAJ_08_12_2026-11_34_40"
+   ],
+   "published": "2026-12-26T09:53:44.978Z",
+   "updated": "2026-12-26T09:53:44.978Z",
+   "agency": null,
+   "privateOwner": false,
+   "agencyFee": 1133,
+   "lat": 48.840999071728795,
+   "lng": 2.395016713081476,
+   "approxPosition": true,
+   "firstSeen": "2026-12-26T16:41:59+00:00",
+   "inSector": true,
+   "pricePerM2": 30.9
+  },
   {
    "id": "bi-ag755289-569082575",
    "source": "Bien'ici",
@@ -279,12 +323,12 @@
     "https://file.bienici.com/photo/guy-hoquet-18-GT0862-1929_d2m2j20yzublln.cloudfront.net_833_1113265_71af83a8-a77a-544f-903d-4ffe9408fe04.jpg"
    ],
    "published": "2026-12-16T15:49:15.540Z",
-   "updated": "2026-12-25T13:33:29.077Z",
+   "updated": "2026-12-26T13:11:52.086Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1233.15,
-   "lat": 48.821051636391545,
-   "lng": 2.4138908417480858,
+   "lat": 48.820911636391514,
+   "lng": 2.4133908428741835,
    "approxPosition": true,
    "firstSeen": "2026-12-16T18:00:05+00:00",
    "inSector": true,
