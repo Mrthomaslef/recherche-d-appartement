@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T18:00:04+00:00",
- "count": 59,
+ "updated": "2026-12-27T17:09:06+00:00",
+ "count": 58,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,7 +13,8 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
   {
@@ -48,7 +49,7 @@
     "https://file.bienici.com/photo/immo-facile-61852485_media.immo-facile.com_office5_fredeliondaumesnil_050625_catalog_images_pr_p_6_1_8_5_2_4_8_5_61852485i.jpg_DATEMAJ_08_12_2026-11_34_40"
    ],
    "published": "2026-12-26T09:53:44.978Z",
-   "updated": "2026-12-26T09:53:44.978Z",
+   "updated": "2026-12-27T05:12:48.704Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1133,
@@ -194,59 +195,6 @@
    "firstSeen": "2026-12-23T06:30:03+00:00",
    "inSector": false,
    "pricePerM2": 38.9
-  },
-  {
-   "id": "bi-immo-facile-61884070",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/immo-facile-61884070",
-   "price": 2200,
-   "chargesIncluded": true,
-   "charges": 250,
-   "surface": 66.43,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12e",
-   "district": "Bel-Air - Sud",
-   "floor": "8/11",
-   "elevator": true,
-   "furnished": false,
-   "energy": "C",
-   "title": "Appartement Paris 3 pièce(s) 66.43 m2",
-   "description": "PARIS 12ème- RUE DU COLONEL OUDOT - À PROXIMITÉ DU BOIS DE VINCENNES<br>BEAU 3 PIÈCES LUMINEUX AVEC BALCON, BOX ET CAVE<br>Idéalement situé dans le 12ème arrondissement de Paris, à proximité du métro Porte Dorée, des commerces et du bois de Vincennes, découvrez ce bel appartement de 66,43 m², situé au 8ème étage avec ascenseur  et gardien.<br>Bénéficiant d'une belle luminosité, d'une vue dégagée et d'un environnement calme, cet appartement ensoleillé offre un cadre de vie particulièrement agréable.<br>Il se compose :  d'une entrée, d'un beau double séjour ouvrant sur un balcon de 5,80 m², d'un",
-   "photo": "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070a.jpg_DATEMAJ_17_12_2026-14_31_15",
-   "photos": [
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070a.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070b.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070c.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070d.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070e.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070f.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070g.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070h.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070i.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070j.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070k.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070l.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070m.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070n.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070o.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070p.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070q.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070r.jpg_DATEMAJ_17_12_2026-14_31_15",
-    "https://file.bienici.com/photo/immo-facile-61884070_media.immo-facile.com_office20_dugommiergestion_020123_catalog_images_pr_p_6_1_8_8_4_0_7_0_61884070s.jpg_DATEMAJ_17_12_2026-14_31_15"
-   ],
-   "published": "2026-12-22T12:51:56.921Z",
-   "updated": "2026-12-23T05:04:59.892Z",
-   "agency": null,
-   "privateOwner": false,
-   "agencyFee": 996,
-   "lat": 48.83662845039065,
-   "lng": 2.406667041413445,
-   "approxPosition": true,
-   "firstSeen": "2026-12-22T17:53:06+00:00",
-   "inSector": true,
-   "pricePerM2": 33.1
   },
   {
    "id": "bi-laforet-immo-facile-53076264",
