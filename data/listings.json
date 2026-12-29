@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:13:43+00:00",
+ "updated": "2026-12-29T06:30:06+00:00",
  "count": 59,
  "criteria": {
   "minRooms": 3,
@@ -13,8 +13,7 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
   {
@@ -101,7 +100,7 @@
     "https://file.bienici.com/photo/immo-facile-59485633_media.immo-facile.com_office12_2yfonc_081220_catalog_images_pr_p_5_9_4_8_5_6_3_3_59485633r.jpg_DATEMAJ_08_11_2025-19_54_21"
    ],
    "published": "2026-12-28T15:39:58.495Z",
-   "updated": "2026-12-28T15:39:58.495Z",
+   "updated": "2026-12-29T05:15:10.183Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
