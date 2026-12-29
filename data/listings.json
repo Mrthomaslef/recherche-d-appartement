@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:00:06+00:00",
+ "updated": "2026-12-29T18:20:41+00:00",
  "count": 59,
  "criteria": {
   "minRooms": 3,
@@ -13,7 +13,8 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
   {
