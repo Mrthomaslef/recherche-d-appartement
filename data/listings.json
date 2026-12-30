@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T18:20:41+00:00",
- "count": 59,
+ "updated": "2026-12-30T06:30:06+00:00",
+ "count": 58,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,8 +13,7 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
   {
@@ -46,7 +45,7 @@
     "https://file.bienici.com/photo/laforet-immo-facile-53084251_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_8_4_2_5_1_53084251f.jpg_DATEMAJ_29_12_2026-12_59_55"
    ],
    "published": "2026-12-29T15:32:27.111Z",
-   "updated": "2026-12-29T15:32:27.111Z",
+   "updated": "2026-12-30T05:11:56.084Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -97,7 +96,7 @@
     "https://file.bienici.com/photo/immo-facile-59485633_media.immo-facile.com_office12_2yfonc_081220_catalog_images_pr_p_5_9_4_8_5_6_3_3_59485633r.jpg_DATEMAJ_08_11_2025-19_54_21"
    ],
    "published": "2026-12-28T15:39:58.495Z",
-   "updated": "2026-12-29T05:15:10.183Z",
+   "updated": "2026-12-29T19:19:14.119Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": null,
@@ -243,46 +242,6 @@
    "firstSeen": "2026-12-23T06:30:03+00:00",
    "inSector": false,
    "pricePerM2": 38.9
-  },
-  {
-   "id": "bi-laforet-immo-facile-53076264",
-   "source": "Bien'ici",
-   "url": "https://www.bienici.com/annonce/laforet-immo-facile-53076264",
-   "price": 1970.41,
-   "chargesIncluded": true,
-   "charges": 95,
-   "surface": 56.15,
-   "rooms": 3,
-   "bedrooms": 2,
-   "zip": "75012",
-   "city": "Paris 12e",
-   "district": "Nation - Picpus",
-   "floor": "1/8",
-   "elevator": null,
-   "furnished": true,
-   "energy": "F",
-   "title": "Appartement Paris 3 pièce(s) 56.15 m2",
-   "description": "APPARTEMENT LOUÉ MEUBLÉ - DISPONIBLE IMMÉDIATEMENT<br>Votre agence Laforêt Nation Paris 12 vous propose à la location un très bel appartement de 3 pièces, situé passage du Génie.<br>L'appartement se compose d'une entrée donnant sur un agréable séjour avec salon et salle à manger, ouvert sur une cuisine équipée, de deux chambres ainsi que d'une grande salle d'eau avec douche.<br>Chauffage et eau chaude individuels électriques.<br>",
-   "photo": "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264a.jpg_DATEMAJ_19_12_2026-12_04_01",
-   "photos": [
-    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264a.jpg_DATEMAJ_19_12_2026-12_04_01",
-    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264b.jpg_DATEMAJ_19_12_2026-12_04_01",
-    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264c.jpg_DATEMAJ_19_12_2026-12_04_01",
-    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264d.jpg_DATEMAJ_19_12_2026-12_04_01",
-    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264e.jpg_DATEMAJ_19_12_2026-12_04_01",
-    "https://file.bienici.com/photo/laforet-immo-facile-53076264_media.immo-facile.com_office6_laforet_paris11voltaire_catalog_images_pr_p_5_3_0_7_6_2_6_4_53076264f.jpg_DATEMAJ_19_12_2026-12_21_30"
-   ],
-   "published": "2026-12-19T12:44:49.534Z",
-   "updated": "2026-12-23T21:53:52.981Z",
-   "agency": null,
-   "privateOwner": false,
-   "agencyFee": 849.54,
-   "lat": 48.848543383899134,
-   "lng": 2.388705084802283,
-   "approxPosition": true,
-   "firstSeen": "2026-12-24T06:30:04+00:00",
-   "inSector": false,
-   "pricePerM2": 35.1
   },
   {
    "id": "bi-guy-hoquet-18-GT0862-1929",
@@ -1517,7 +1476,7 @@
     "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_15.jpg_INSOON_EB_5512801818_20261201180700"
    ],
    "published": "2026-12-01T17:39:27.795Z",
-   "updated": "2026-12-28T18:00:56.802Z",
+   "updated": "2026-12-29T18:18:01.130Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1139,
