@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:30:07+00:00",
+ "updated": "2026-12-31T18:00:05+00:00",
  "count": 61,
  "criteria": {
   "minRooms": 3,
@@ -48,8 +48,8 @@
     "https://file.bienici.com/photo/netty-instantimmo-appt-9877_img.netty.immo_productcw_instantimmo_2_LA9877_17715384972_LA9877_2_original.jpg",
     "https://file.bienici.com/photo/netty-instantimmo-appt-9877_img.netty.immo_productcw_instantimmo_2_LA9877_17715384982_LA9877_3_original.jpg"
    ],
-   "published": "2026-12-30T19:02:26.671Z",
-   "updated": "2026-12-30T19:02:26.671Z",
+   "published": "2026-12-31T07:21:13.678Z",
+   "updated": "2026-12-31T07:21:13.678Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 949,
@@ -78,7 +78,7 @@
    "furnished": true,
    "energy": "D",
    "title": "Appartement - 2ème étage - 61,22 m2 - 3 pièces - Meublé",
-   "description": "Réf. AN005767 - Appartement meublé 3 pièces – 61,22 m² – Lumineux et traversant - disponible fin septembre,\n\nSitué au 2ème étage d'un immeuble bien entretenu sans ascenseur, cet appartement meublé de 61,22 m² vous séduira par sa luminosité et son agencement optimisé. Traversant, il bénéficie d'une belle exposition et d'un environnement particulièrement calme, dans une rue à sens unique, avec une agréable vue sur cour arborée.\n\nIdéalement situé, le bien se trouve à seulement 400 mètres à pied de la Ligne 8 du métro de Paris (station Porte Dorée), à proximité immédiate des commerces, des écoles ",
+   "description": "Réf. AN005767 - Appartement meublé 3 pièces – 61,22 m² – Lumineux et traversant - disponible à partir du 12 janvier\n\nSitué au 2ème étage d'un immeuble bien entretenu sans ascenseur, cet appartement meublé de 61,22 m² vous séduira par sa luminosité et son agencement optimisé. Traversant, il bénéficie d'une belle exposition et d'un environnement particulièrement calme, dans une rue à sens unique, avec une agréable vue sur cour arborée.\n\nIdéalement situé, le bien se trouve à seulement 400 mètres à pied de la Ligne 8 du métro de Paris (station Porte Dorée), à proximité immédiate des commerces, des",
    "photo": "https://file.bienici.com/photo/ag210198-570359213_photos.ubiflow.net_210198_570359213_photos_1.jpg_INSOON_EB_5512801818_20261230152116",
    "photos": [
     "https://file.bienici.com/photo/ag210198-570359213_photos.ubiflow.net_210198_570359213_photos_1.jpg_INSOON_EB_5512801818_20261230152116",
@@ -93,7 +93,7 @@
     "https://file.bienici.com/photo/ag210198-570359213_photos.ubiflow.net_210198_570359213_photos_10.jpg_INSOON_EB_5512801818_20261230152116"
    ],
    "published": "2026-12-30T15:21:30.988Z",
-   "updated": "2026-12-30T15:21:30.988Z",
+   "updated": "2026-12-31T11:05:39.523Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 926.2586,
@@ -407,12 +407,12 @@
     "https://file.bienici.com/photo/guy-hoquet-18-GT0862-1929_d2m2j20yzublln.cloudfront.net_833_1113265_71af83a8-a77a-544f-903d-4ffe9408fe04.jpg"
    ],
    "published": "2026-12-16T15:49:15.540Z",
-   "updated": "2026-12-30T12:04:42.260Z",
+   "updated": "2026-12-31T11:34:28.925Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1233.15,
-   "lat": 48.820911636391514,
-   "lng": 2.4133908428741835,
+   "lat": 48.82104263639153,
+   "lng": 2.4139398418204783,
    "approxPosition": true,
    "firstSeen": "2026-12-16T18:00:05+00:00",
    "inSector": true,
@@ -534,8 +534,8 @@
    "agency": null,
    "privateOwner": false,
    "agencyFee": 846.96,
-   "lat": 48.83345824078413,
-   "lng": 2.399207219952493,
+   "lat": 48.835804240784114,
+   "lng": 2.394935200621976,
    "approxPosition": true,
    "firstSeen": "2026-12-14T18:00:04+00:00",
    "inSector": true,
@@ -1606,7 +1606,7 @@
     "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_15.jpg_INSOON_EB_5512801818_20261201180700"
    ],
    "published": "2026-12-01T17:39:27.795Z",
-   "updated": "2026-12-30T18:15:25.300Z",
+   "updated": "2026-12-31T10:01:42.841Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1139,
