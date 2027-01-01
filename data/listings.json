@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:17:58+00:00",
+ "updated": "2027-01-01T06:30:05+00:00",
  "count": 61,
  "criteria": {
   "minRooms": 3,
@@ -13,8 +13,7 @@
   }
  },
  "errors": [
-  "Logic-Immo",
-  "PAP"
+  "Logic-Immo"
  ],
  "listings": [
   {
@@ -29,7 +28,7 @@
    "bedrooms": 2,
    "zip": "94220",
    "city": "Charenton-le-Pont",
-   "district": "Bercy",
+   "district": "Quai des Carrières",
    "floor": "2",
    "elevator": false,
    "furnished": true,
@@ -54,8 +53,8 @@
    "agency": null,
    "privateOwner": false,
    "agencyFee": 949,
-   "lat": 48.822467314877166,
-   "lng": 2.397509430852357,
+   "lat": 48.81837731487716,
+   "lng": 2.4118784807542415,
    "approxPosition": true,
    "firstSeen": "2026-12-30T18:00:06+00:00",
    "inSector": true,
