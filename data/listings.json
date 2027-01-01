@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T06:30:05+00:00",
- "count": 61,
+ "updated": "2027-01-01T18:36:10+00:00",
+ "count": 62,
  "criteria": {
   "minRooms": 3,
   "minSurface": 55,
@@ -13,7 +13,8 @@
   }
  },
  "errors": [
-  "Logic-Immo"
+  "Logic-Immo",
+  "PAP"
  ],
  "listings": [
   {
@@ -48,8 +49,8 @@
     "https://file.bienici.com/photo/netty-instantimmo-appt-9877_img.netty.immo_productcw_instantimmo_2_LA9877_17715384972_LA9877_2_original.jpg",
     "https://file.bienici.com/photo/netty-instantimmo-appt-9877_img.netty.immo_productcw_instantimmo_2_LA9877_17715384982_LA9877_3_original.jpg"
    ],
-   "published": "2026-12-31T07:21:13.678Z",
-   "updated": "2026-12-31T07:21:13.678Z",
+   "published": "2027-01-01T07:21:36.787Z",
+   "updated": "2027-01-01T07:21:36.787Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 949,
@@ -419,6 +420,49 @@
    "pricePerM2": 30.4
   },
   {
+   "id": "bi-guy-hoquet-18-GT0862-3777",
+   "source": "Bien'ici",
+   "url": "https://www.bienici.com/annonce/guy-hoquet-18-GT0862-3777",
+   "price": 2646,
+   "chargesIncluded": true,
+   "charges": 400,
+   "surface": 73.26,
+   "rooms": 3,
+   "bedrooms": 2,
+   "zip": "75012",
+   "city": "Paris 12e",
+   "district": "Nation - Picpus",
+   "floor": "4/8",
+   "elevator": null,
+   "furnished": true,
+   "energy": "E",
+   "title": "Appartement T3 meublé avec balcon - Boulevard Diderot",
+   "description": "Paris 12e – Boulevard Diderot, à proximité de Nation et de la ligne 8. Appartement 3 pièces meublé de 73,26 m² habitables, situé au 4e étage sur entresol avec ascenseur. Entrée, séjour avec balcon, cuisine aménagée et équipée, deux chambres dont une avec balcon, salle d’eau et WC. Chauffage collectif. Disponible immédiatement.<br>Loyer : 2 446 € hors charges + 200 € de charges, soit 2 646 € charges comprises. Zone soumise à encadrement : loyer de référence 2 036,63 €, loyer de référence majoré 2 446,88 €, sans complément de loyer. Dépôt de garantie : 4 892 €. Honoraires locataire : 1 098,90 € ",
+   "photo": "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_263c133c-7e12-5bb5-898d-b15e1d51c8db.jpg",
+   "photos": [
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_263c133c-7e12-5bb5-898d-b15e1d51c8db.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_fbd507a1-3881-5048-88d4-a0ea8c27292b.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_4dba3a32-a497-57b0-8794-20beb0bac2f1.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_710c1e59-fbe7-5228-aaae-0a254fd795c1.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_75c6b533-61dd-5c1f-b5cb-3f5017208368.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_0939998f-eb53-542e-97ec-e1ac63c1ed6a.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_571c00f2-7971-5de7-bbc8-9270987e155c.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_21b86c2e-913d-5ae2-82ab-686517df92a8.jpg",
+    "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_b636dfa9-6b17-5872-bb51-08890341cf18.jpg"
+   ],
+   "published": "2026-12-16T15:49:15.540Z",
+   "updated": "2027-01-01T13:16:13.281Z",
+   "agency": null,
+   "privateOwner": false,
+   "agencyFee": 1098.9,
+   "lat": 48.84759267599074,
+   "lng": 2.3872002564588226,
+   "approxPosition": true,
+   "firstSeen": "2027-01-01T18:36:10+00:00",
+   "inSector": false,
+   "pricePerM2": 36.1
+  },
+  {
    "id": "bi-ag756444-567576446",
    "source": "Bien'ici",
    "url": "https://www.bienici.com/annonce/ag756444-567576446",
@@ -534,8 +578,8 @@
    "agency": null,
    "privateOwner": false,
    "agencyFee": 846.96,
-   "lat": 48.835804240784114,
-   "lng": 2.394935200621976,
+   "lat": 48.83345824078413,
+   "lng": 2.399207219952493,
    "approxPosition": true,
    "firstSeen": "2026-12-14T18:00:04+00:00",
    "inSector": true,
@@ -1606,7 +1650,7 @@
     "https://file.bienici.com/photo/ag757532-564183617_photos.ubiflow.net_757532_564183617_photos_15.jpg_INSOON_EB_5512801818_20261201180700"
    ],
    "published": "2026-12-01T17:39:27.795Z",
-   "updated": "2026-12-31T10:01:42.841Z",
+   "updated": "2027-01-01T18:14:18.419Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1139,
