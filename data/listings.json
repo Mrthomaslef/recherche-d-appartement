@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:36:10+00:00",
+ "updated": "2027-01-02T17:11:12+00:00",
  "count": 62,
  "criteria": {
   "minRooms": 3,
@@ -408,12 +408,12 @@
     "https://file.bienici.com/photo/guy-hoquet-18-GT0862-1929_d2m2j20yzublln.cloudfront.net_833_1113265_71af83a8-a77a-544f-903d-4ffe9408fe04.jpg"
    ],
    "published": "2026-12-16T15:49:15.540Z",
-   "updated": "2026-12-31T11:34:28.925Z",
+   "updated": "2027-01-02T12:55:54.499Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1233.15,
-   "lat": 48.82104263639153,
-   "lng": 2.4139398418204783,
+   "lat": 48.82084963639152,
+   "lng": 2.41332484337288,
    "approxPosition": true,
    "firstSeen": "2026-12-16T18:00:05+00:00",
    "inSector": true,
@@ -451,12 +451,12 @@
     "https://file.bienici.com/photo/guy-hoquet-18-GT0862-3777_d2m2j20yzublln.cloudfront.net_833_1114337_b636dfa9-6b17-5872-bb51-08890341cf18.jpg"
    ],
    "published": "2026-12-16T15:49:15.540Z",
-   "updated": "2027-01-01T13:16:13.281Z",
+   "updated": "2027-01-02T12:55:53.911Z",
    "agency": null,
    "privateOwner": false,
    "agencyFee": 1098.9,
-   "lat": 48.84759267599074,
-   "lng": 2.3872002564588226,
+   "lat": 48.84734512955784,
+   "lng": 2.386767726095766,
    "approxPosition": true,
    "firstSeen": "2027-01-01T18:36:10+00:00",
    "inSector": false,
